@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react"
 import { useTranslation } from "react-i18next"
 import { Button } from "@/components/ui/button"
-import { SITE, waLink } from "@/data/content"
+import { SITE } from "@/data/content"
+import { navigateTo } from "@/App"
 import { cn } from "@/lib/utils"
 
 const LANGS = [
@@ -10,10 +11,9 @@ const LANGS = [
 ]
 
 const NAV_LINKS = [
-  { href: "#servicios", key: "nav.services" },
-  { href: "#proceso", key: "nav.process" },
-  { href: "#precios", key: "nav.pricing" },
   { href: "#sobre-mi", key: "nav.about" },
+  { href: "#proyectos", key: "nav.projects" },
+  { href: "#contacto", key: "nav.contact" },
 ]
 
 export function Header() {
@@ -33,7 +33,7 @@ export function Header() {
   }, [])
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40 bg-obsidian">
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-ash-border/40 bg-obsidian/90 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between px-5">
         <a
           href="#inicio"
@@ -84,9 +84,7 @@ export function Header() {
 
           <Button
             className="hidden sm:inline-flex"
-            onClick={() =>
-              window.open(waLink(t("wa.diagnostic")), "_blank")
-            }
+            onClick={() => navigateTo("/portafolio")}
           >
             {t("header.cta")}
           </Button>

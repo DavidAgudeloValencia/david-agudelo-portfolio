@@ -1,187 +1,59 @@
 {
   "header": {
-    "cta": "Cotizar desarrollo"
+    "cta": "Portafolio interactivo"
   },
   "nav": {
     "label": "Secciones",
-    "services": "Servicios",
-    "process": "Proceso",
-    "pricing": "Precios",
-    "about": "Sobre mí"
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto"
   },
   "hero": {
-    "label": "David Agudelo · Medellín",
-    "title": "Desarrollo de Software",
-    "subtitle": "a la medida",
-    "subtitleLabel": "Sistemas web, plataformas a la medida y aplicaciones robustas para hacer crecer tu negocio. Software moderno, rápido y diseñado para tus necesidades reales.",
-    "ctaPrimary": "Cotizar tu proyecto",
-    "ctaSecondary": "Ver servicios",
-    "statsLabel": "Resultados reales",
-    "scroll": "SCROLL",
+    "label": "David Agudelo · Medellín, Colombia",
+    "title": "Full Stack",
+    "subtitle": "Developer",
+    "subtitleLabel": "Construyo aplicaciones web y APIs con PHP (Laravel) y JavaScript (React). Más de 5 años llevando ideas desde el diseño hasta producción.",
+    "ctaPrimary": "Portafolio interactivo",
+    "ctaSecondary": "Ver proyectos",
+    "statsLabel": "De un vistazo",
     "stats": [
-      { "value": "4+", "label": "Años full stack" },
-      { "value": "100%", "label": "A la medida" },
-      { "value": "1–2 sem", "label": "Entrega MVP / Fase 1" },
-      { "value": "+40%", "label": "Eficiencia operativa" }
-    ]
-  },
-  "marquee": {
-    "label": "Construyo software para sectores como",
-    "sectors": [
-      "Clínicas y consultorios",
-      "Restaurantes y cafeterías",
-      "Ferreterías y almacenes",
-      "Talleres y constructoras",
-      "Gimnasios y spas",
-      "Droguerías y farmacias"
-    ]
-  },
-  "launch": {
-    "badge": "Oferta de lanzamiento",
-    "title": "Tu sistema o plataforma web lista en tiempo récord",
-    "price": "$1.9M",
-    "retainer": "+ soporte y evolución opcional",
-    "note": "Cupos limitados para nuevos proyectos de desarrollo. Incluye arquitectura moderna, panel de administración y despliegue a producción.",
-    "cta": "Quiero cotizar mi proyecto"
-  },
-  "services": {
-    "label": "Servicios",
-    "title": "Soluciones de software para tu negocio",
-    "subtitle": "Construyo plataformas y sistemas modernos que impulsan tus ventas y simplifican tus operaciones. Todo entregable con código limpio y soporte continuo.",
-    "items": [
-      {
-        "title": "Aplicaciones Web y Paneles",
-        "description": "Sistemas administrativos, portales para clientes, cotizadores y plataformas a la medida construidas con React y Laravel.",
-        "tag": "Desarrollo"
-      },
-      {
-        "title": "APIs e Integraciones de Sistemas",
-        "description": "Conecto tu software con pasarelas de pago, facturación electrónica, CRMs y bases de datos seguras y escalables.",
-        "tag": "Arquitectura"
-      },
-      {
-        "title": "Software de Gestión y Facturación",
-        "description": "Sistemas para control de inventarios, pedidos, seguimiento de clientes y reportería sin depender de hojas de cálculo.",
-        "tag": "Sistemas"
-      },
-      {
-        "title": "Landing Pages y Plataformas Web",
-        "description": "Sitios web de alto impacto, rápidos, optimizados para conversión y adaptados a cualquier dispositivo.",
-        "tag": "Frontend"
-      }
-    ]
-  },
-  "process": {
-    "label": "Cómo trabajo",
-    "title": "Un proceso claro, ágil y sin sorpresas",
-    "items": [
-      {
-        "step": "01",
-        "title": "Diagnóstico y requerimientos",
-        "description": "15 min por llamada. Evaluamos las necesidades técnicas y comerciales de tu proyecto."
-      },
-      {
-        "step": "02",
-        "title": "Propuesta y arquitectura",
-        "description": "Definición clara de alcance, tecnologías recomendadas, hitos y cronograma de entrega."
-      },
-      {
-        "step": "03",
-        "title": "Desarrollo y entrega ágil",
-        "description": "Construcción modular, pruebas continuas y despliegue en producción con guía de uso."
-      },
-      {
-        "step": "04",
-        "title": "Soporte y evolución",
-        "description": "Garantía, mantenimiento preventivo y nuevas funcionalidades a medida que crece tu negocio."
-      }
-    ]
-  },
-  "pricing": {
-    "label": "Inversión",
-    "title": "Planes y cotizaciones transparentes",
-    "subtitle": "Cada desarrollo se cotiza según requerimientos y alcance. Estos son los referentes de arranque.",
-    "featured": "Más pedido",
-    "disclaimer": "Todos los valores en COP. Cada proyecto cuenta con factura electrónica y contrato formal por hitos de entrega.",
-    "items": [
-      {
-        "name": "Diagnóstico Técnico",
-        "amount": "$0",
-        "note": "Evaluación sin costo",
-        "features": ["Revisión técnica de requerimientos", "Estimación de arquitectura y tiempos", "Sin compromiso"],
-        "ctaLabel": "Agendarlo",
-        "ctaMessage": "Hola David, quiero cotizar un desarrollo de software para mi negocio."
-      },
-      {
-        "name": "Desarrollo Web / MVP",
-        "amount": "$2 – 4 M",
-        "note": "Proyecto · pago 50/50",
-        "features": ["Sitio web interactivo o MVP funcional", "Frontend moderno + backend estructurado", "Entrega ágil y puesta en producción", "Soporte y garantía inicial"],
-        "ctaLabel": "Pedir cotización",
-        "ctaMessage": "Hola David, me interesa cotizar un desarrollo web / MVP."
-      },
-      {
-        "name": "Software a la Medida",
-        "amount": "$4 – 10 M",
-        "note": "Sistemas completos · pago por hitos",
-        "featured": true,
-        "features": ["Paneles administrativos, cotizadores o plataformas", "Arquitectura escalable (Laravel / React / SQL)", "Integración de pagos y facturación", "Pago por hitos de entrega (50/30/20)"],
-        "ctaLabel": "Pedir cotización",
-        "ctaMessage": "Hola David, me interesa un software a la medida para mi negocio."
-      },
-      {
-        "name": "Soporte y Evolución",
-        "amount": "$500K – 1.5M",
-        "note": "Por mes · opcional",
-        "features": ["Mantenimiento y mejoras continuas", "Nuevas funcionalidades y módulos", "Optimización de rendimiento y seguridad", "Soporte técnico prioritario"],
-        "ctaLabel": "Saber más",
-        "ctaMessage": "Hola David, quiero saber más del soporte y mantenimiento mensual."
-      }
-    ]
-  },
-  "demo": {
-    "label": "Demo",
-    "title": "Atención inmediata para cotizar tu desarrollo",
-    "subtitle": "Escríbeme por WhatsApp para evaluar tu proyecto. Recibes atención inmediata, diagnóstico de alcance y agendamiento de reunión técnica.",
-    "cta": "Cotizar por WhatsApp",
-    "badge": "Simulación interactiva",
-    "features": {
-      "speed": {
-        "title": "Respuesta en < 2 segundos",
-        "desc": "Atención ágil y asesoría directa sobre la viabilidad técnica de tu proyecto."
-      },
-      "ai": {
-        "title": "Alcance y propuesta clara",
-        "desc": "Definición inicial de requerimientos, tecnologías recomendadas y estimación de inversión."
-      },
-      "agenda": {
-        "title": "Agendamiento de reunión técnica",
-        "desc": "Coordinamos una sesión para profundizar en los detalles y entregarte una propuesta formal."
-      }
-    }
+      { "value": "5+", "label": "Años full stack" },
+      { "value": "12", "label": "Repos públicos" },
+      { "value": "Laravel", "label": "React · SQL · TS" },
+      { "value": "Medellín", "label": "Colombia" }
+    ],
+    "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "REST APIs", "Vue", "Git"]
   },
   "about": {
     "label": "Sobre mí",
-    "title": "David, desarrollador full stack enfocado en software y aplicaciones web",
-    "caption": "Desarrollador full stack · Laravel & React",
-    "p1": "Vengo de 4+ años como desarrollador full stack en Movilbox (PHP/Laravel, React, SQL, TypeScript) creando sistemas a la medida, plataformas web y software escalable que resuelven las necesidades reales de tu negocio.",
-    "p2": "Mi método: diagnóstico técnico inicial → propuesta clara con hitos → desarrollo ágil y entregas continuas → soporte y evolución del software.",
+    "title": "David, desarrollador full stack",
+    "caption": "Full Stack Developer · Laravel & React",
+    "p1": "Más de 5 años como desarrollador full stack en Movilbox (PHP/Laravel, React, SQL, TypeScript), construyendo plataformas web y sistemas escalables. En dos semanas desplegué un promedio de 2,5 incidencias diarias a producción, todas validadas y certificadas antes del despliegue, sin descuidar el desarrollo de mi sprint.",
+    "p2": "Me enfoco en código limpio, arquitecturas backend sólidas y APIs bien diseñadas. Aprendo rápido y me gusta resolver problemas reales con tecnología.",
     "highlights": [
-      "4+ años como desarrollador full stack (PHP/Laravel, React, SQL, TypeScript)",
-      "Especialista en aplicaciones web escalables, arquitecturas de backend y APIs",
-      "Persona natural con matrícula mercantil y Régimen Simple",
-      "Facturación electrónica y contratos formales para cada proyecto"
+      "5+ años como desarrollador full stack (PHP/Laravel, React, SQL, TypeScript)",
+      "Ingeniería de Software y Datos — IU Digital (en curso, inicio 2027)",
+      "Tecnólogo ADSI — SENA",
+      "12 repositorios públicos en GitHub con trabajo real"
     ],
-    "ctaWhatsApp": "Escríbeme por WhatsApp",
-    "ctaLinkedIn": "Ver mi LinkedIn"
+    "ctaLInkedIn": "Ver mi LinkedIn"
+  },
+  "projects": {
+    "label": "Proyectos",
+    "title": "Lo que he construido",
+    "subtitle": "Una selección de proyectos personales, de práctica y comerciales.",
+    "viewCode": "Ver código",
+    "visit": "Ver demo",
+    "viewProject": "Ver proyecto"
   },
   "contact": {
     "label": "Contacto",
-    "title": "¿Tienes una idea o necesitas un sistema para tu empresa?",
-    "subtitle": "Escríbeme por WhatsApp, cuéntame sobre tu proyecto y te preparo una propuesta técnica y cotización a la medida.",
-    "cta": "Cotizar proyecto de desarrollo",
+    "title": "Hablemos",
+    "subtitle": "¿Una oportunidad, una colaboración o simplemente quieres conversar sobre tecnología? Escríbeme.",
+    "cta": "Escríbeme por WhatsApp",
     "linkedin": "LinkedIn",
-    "small": "David Agudelo · Medellín, Colombia · Desarrollo Full Stack"
+    "github": "GitHub",
+    "small": "David Agudelo · Medellín, Colombia · Full Stack Developer"
   },
   "footer": {
     "rights": "© 2026 David Agudelo Valencia · Hecho con pasión desde Medellín",
@@ -253,14 +125,22 @@
     ]
   },
   "wa": {
-    "diagnostic": "Hola David, quiero cotizar un desarrollo de software para mi negocio.",
-    "quote": "Hola David, me interesa cotizar un proyecto de desarrollo.",
-    "retainer": "Hola David, quiero información sobre el soporte y mantenimiento de software.",
-    "launch": "Hola David, me interesa la oferta de lanzamiento de desarrollo de software."
+    "contact": "Hola David, vi tu portafolio y me gustaría conversar contigo."
+  },
+  "demo": {
+    "videoFallback": "Tu navegador no soporta video.",
+    "videoDownload": "Descargar video"
   },
   "desktop": {
-    "openCta": "Ver portafolio interactivo",
+    "openCta": "Portafolio interactivo",
     "closeLabel": "Salir del escritorio",
+    "wallpapers": {
+      "title": "Cambiar fondo",
+      "cat": "Gato",
+      "koi": "Estanque koi",
+      "flowers": "Flores",
+      "gradient": "Degradado"
+    },
     "apps": {
       "finder": "Explorador de archivos",
       "email": "Email",
@@ -269,10 +149,11 @@
       "linkedin": "LinkedIn"
     },
     "emailSubject": "Hola David, te escribo desde tu portafolio",
-    "wa": "Hola David, estuve viendo tu portafolio y quiero cotizar un proyecto de desarrollo.",
+    "wa": "Hola David, vi tu portafolio y me gustaría conversar contigo.",
     "finder": {
-      "windowTitle": "CV — David Agudelo",
+      "windowTitle": "Perfil — David Agudelo",
       "emptyFolder": "Esta carpeta está vacía",
+      "filesLabel": "archivos",
       "folders": [
         {
           "id": "about",
@@ -280,7 +161,7 @@
           "notes": [
             {
               "title": "Perfil",
-              "body": "Desarrollador full stack con 4+ años de experiencia construyendo aplicaciones web, paneles de administración y sistemas a la medida para empresas."
+              "body": "Desarrollador full stack con 5+ años de experiencia construyendo aplicaciones web, paneles de administración y sistemas a la medida."
             }
           ]
         },
@@ -290,11 +171,11 @@
           "notes": [
             {
               "title": "Desarrollador full stack — Movilbox",
-              "body": "4+ años desarrollando plataformas con PHP/Laravel, React, SQL y arquitecturas de alto tráfico y disponibilidad."
+              "body": "5+ años desarrollando plataformas con PHP/Laravel, React, SQL y arquitecturas de alto tráfico y disponibilidad."
             },
             {
-              "title": "Desarrollo freelance de software",
-              "body": "Sistemas de gestión, plataformas web a la medida, cotizadores e integraciones de pagos para empresas en diversos sectores."
+              "title": "Métrica destacada",
+              "body": "Promedio de 2,5 incidencias diarias a producción durante dos semanas, validadas y certificadas antes del despliegue, cumpliendo en paralelo mi sprint."
             }
           ]
         },
@@ -303,8 +184,12 @@
           "name": "Educación",
           "notes": [
             {
-              "title": "Formación continua",
-              "body": "Ingeniería y desarrollo de software, profundización en arquitecturas modernas, TypeScript, React, Laravel, Cloud y bases de datos relacionales."
+              "title": "Ingeniería de Software y Datos",
+              "body": "Institución Universitaria Digital de Antioquia (IU Digital) — en curso, inicio 2027."
+            },
+            {
+              "title": "Tecnólogo en Análisis y Desarrollo de Sistemas de Información (ADSI)",
+              "body": "Servicio Nacional de Aprendizaje (SENA) — 2018 – 2020."
             }
           ]
         },
@@ -314,21 +199,7 @@
           "notes": [
             {
               "title": "Stack técnico",
-              "body": "PHP/Laravel · React · TypeScript · SQL / MySQL · REST APIs · Tailwind CSS · Arquitectura de Software · Git"
-            }
-          ]
-        },
-        {
-          "id": "projects",
-          "name": "Proyectos",
-          "notes": [
-            {
-              "title": "Sistemas a la Medida y Paneles Web",
-              "body": "Plataformas para inventarios, facturación, cotizaciones y administración de operaciones empresariales."
-            },
-            {
-              "title": "Aplicaciones Web y APIs",
-              "body": "Desarrollos escalables con interfaces interactivas, integración de pasarelas y alto rendimiento."
+              "body": "PHP/Laravel · React · TypeScript · SQL / MySQL · REST APIs · Vue · Tailwind CSS · Arquitectura de Software · Git"
             }
           ]
         },
@@ -338,7 +209,7 @@
           "notes": [
             {
               "title": "WhatsApp",
-              "body": "304 671 0563 — atención y cotizaciones directas"
+              "body": "+57 305 258 0913"
             },
             {
               "title": "Email",
@@ -347,6 +218,10 @@
             {
               "title": "LinkedIn",
               "body": "/in/david-agudelo-valencia"
+            },
+            {
+              "title": "GitHub",
+              "body": "github.com/DavidAgudeloValencia"
             },
             {
               "title": "Ubicación",
@@ -362,8 +237,8 @@
       "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "Git"]
     },
     "profile": {
-      "title": "FULL-STACK · DESARROLLO DE SOFTWARE",
-      "description": "Desarrollador full stack con 4+ años creando aplicaciones web y sistemas a la medida con PHP/Laravel, React, TypeScript y SQL.",
+      "title": "FULL-STACK DEVELOPER",
+      "description": "Desarrollador full stack con 5+ años creando aplicaciones web con PHP/Laravel, React, TypeScript y SQL.",
       "moreAbout": "MÁS SOBRE MÍ"
     },
     "icons": {
@@ -371,7 +246,7 @@
       "notes": "Notas",
       "publications": "Publicaciones",
       "cv": "Perfil / CV",
-      "demo": "Demo",
+      "demo": "Contacto",
       "gallery": "Galería"
     },
     "windows": {
@@ -390,10 +265,10 @@
           "body": "Código y proyectos en público."
         }
       ],
-      "demoTitle": "Cotización de Proyecto",
+      "demoTitle": "Hablemos",
       "galleryTitle": "Galería",
       "galleryEmpty": "Aún no hay proyectos en la galería.",
-      "demoCta": "Cotizar por WhatsApp",
+      "demoCta": "Escríbeme por WhatsApp",
       "minimizeLabel": "Minimizar",
       "maximizeLabel": "Maximizar",
       "restoreLabel": "Restaurar",
@@ -428,56 +303,51 @@
       "title": "Notificaciones",
       "dismiss": "Cerrar",
       "messages": [
-        "Oferta de lanzamiento: desarrollo web o MVP con entrega ágil.",
-        "Cotización inicial sin costo: analizamos los requerimientos de tu sistema.",
-        "Planes de mantenimiento y evolución continua de software.",
-        "Desarrollo a la medida con pagos por hitos (50/30/20).",
-        "Stack tecnológico: Laravel, React, TypeScript y bases de datos SQL."
+        "Explora mis proyectos: Multi-Tenancy Bot, StorageK, RolHelperX y más.",
+        "5+ años de experiencia full stack con PHP/Laravel y React.",
+        "Estudio Ingeniería de Software y Datos en IU Digital.",
+        "Mi código está en GitHub: github.com/DavidAgudeloValencia.",
+        "Stack: Laravel, React, TypeScript y bases de datos SQL."
       ]
     },
     "demoChat": {
       "botName": "David Agudelo",
-      "subtitle": "Desarrollo de Software · en línea",
+      "subtitle": "Full Stack Developer · en línea",
       "typing": "escribiendo",
       "today": "Hoy",
       "encrypted": "Los mensajes están cifrados de extremo a extremo",
       "placeholder": "Mensaje",
-      "caption": "Atención inmediata y personalizada para evaluar y cotizar el desarrollo de tu aplicación o sistema.",
+      "caption": "Respuesta directa para oportunidades, colaboraciones o simplemente conversar sobre tecnología.",
       "messages": [
         {
           "from": "user",
-          "text": "Hola David, ¿me cotizan un desarrollo de software para mi negocio? 💻",
+          "text": "Hola David, vi tu portafolio y me gustó mucho tu trabajo 👋",
           "time": "11:47 p. m."
         },
         {
           "from": "bot",
-          "text": "¡Hola! 👋 Con gusto te asesoramos con el desarrollo de tu proyecto.",
-          "time": "11:47 p. m."
-        },
-        {
-          "from": "bot",
-          "text": "Desarrollamos: 1️⃣ Aplicaciones y plataformas web · 2️⃣ Sistemas a la medida (inventario/ventas/ERP) · 3️⃣ Sitios web de alto impacto",
+          "text": "¡Hola! Gracias por pasarte. ¿Qué te interesó?",
           "time": "11:47 p. m."
         },
         {
           "from": "user",
-          "text": "Necesito un sistema a la medida para gestionar ventas e inventario 📊",
+          "text": "El proyecto Multi-Tenancy Bot se ve genial, ¿puedes contarme más?",
           "time": "11:48 p. m."
         },
         {
           "from": "bot",
-          "text": "¡Excelente! Trabajamos con arquitecturas modernas y escalables (React, Laravel, SQL). ¿Para qué tipo de empresa es?",
+          "text": "¡Claro! Es una plataforma multi-tenant de agentes de WhatsApp con RAG. Lo construí con Python y lo desplegué en Cloudflare.",
           "time": "11:48 p. m."
         },
         {
           "from": "user",
-          "text": "Es para una distribuidora y tienda con 3 sedes 🏢",
+          "text": "Suena perfecto para lo que estamos armando. ¿Conversamos una oportunidad?",
           "time": "11:48 p. m."
         },
         {
           "from": "bot",
-          "text": "Perfecto ✔ Te agendé una llamada técnica para mañana 10 a. m. para revisar requerimientos y darte una cotización exacta.",
-          "time": "11:48 p. m."
+          "text": "Con gusto ✔ Escríbeme por aquí o por email y coordinamos una llamada.",
+          "time": "11:49 p. m."
         }
       ]
     }

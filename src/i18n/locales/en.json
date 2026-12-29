@@ -1,286 +1,167 @@
 {
   "header": {
-    "cta": "Get a quote"
+    "cta": "Interactive portfolio"
   },
   "nav": {
     "label": "Sections",
-    "services": "Services",
-    "process": "Process",
-    "pricing": "Pricing",
-    "about": "About me"
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
   },
   "hero": {
-    "label": "David Agudelo · Medellín",
-    "title": "Custom Software",
-    "subtitle": "Development",
-    "subtitleLabel": "Web systems, custom platforms, and robust apps to grow your business. Modern, fast software tailored to your real needs.",
-    "ctaPrimary": "Quote your project",
-    "ctaSecondary": "See services",
-    "statsLabel": "Real results",
-    "scroll": "SCROLL",
+    "label": "David Agudelo · Medellín, Colombia",
+    "title": "Full Stack",
+    "subtitle": "Developer",
+    "subtitleLabel": "I build web apps and APIs with PHP (Laravel) and JavaScript (React). 5+ years taking ideas from design to production.",
+    "ctaPrimary": "Interactive portfolio",
+    "ctaSecondary": "View projects",
+    "statsLabel": "At a glance",
     "stats": [
-      { "value": "4+", "label": "Years full stack" },
-      { "value": "100%", "label": "Custom built" },
-      { "value": "1–2 wks", "label": "MVP / Phase 1 delivery" },
-      { "value": "+40%", "label": "Operational efficiency" }
-    ]
-  },
-  "marquee": {
-    "label": "Building software for industries like",
-    "sectors": [
-      "Clinics and healthcare",
-      "Restaurants and cafés",
-      "Hardware stores",
-      "Workshops and builders",
-      "Gyms and wellness",
-      "Retail and pharmacies"
-    ]
-  },
-  "launch": {
-    "badge": "Launch offer",
-    "title": "Your web system or platform ready in record time",
-    "price": "$1.9M",
-    "retainer": "+ optional support & evolution",
-    "note": "Limited spots for new development projects. Includes modern architecture, admin dashboard, and production deployment.",
-    "cta": "I want to quote my project"
-  },
-  "services": {
-    "label": "Services",
-    "title": "Software solutions for your business",
-    "subtitle": "I build modern web systems and platforms that boost your sales and simplify your operations. Clean code and continuous support.",
-    "items": [
-      {
-        "title": "Web Apps & Admin Panels",
-        "description": "Administrative dashboards, customer portals, custom quoters, and platforms built with React and Laravel.",
-        "tag": "Development"
-      },
-      {
-        "title": "APIs & System Integrations",
-        "description": "I connect your software with payment gateways, electronic invoicing, CRMs, and secure, scalable databases.",
-        "tag": "Architecture"
-      },
-      {
-        "title": "Management & Invoicing Systems",
-        "description": "Custom software for inventory control, order tracking, sales management, and reporting without relying on spreadsheets.",
-        "tag": "Systems"
-      },
-      {
-        "title": "Landing Pages & Web Platforms",
-        "description": "High-impact, lightning-fast web platforms optimized for conversion and tailored across all devices.",
-        "tag": "Frontend"
-      }
-    ]
-  },
-  "process": {
-    "label": "How I work",
-    "title": "A clear, agile process with no surprises",
-    "items": [
-      {
-        "step": "01",
-        "title": "Requirements diagnosis",
-        "description": "15 min call. We assess the technical and business requirements for your software."
-      },
-      {
-        "step": "02",
-        "title": "Proposal & architecture",
-        "description": "Clear definition of deliverables, recommended tech stack, milestones, and delivery timeline."
-      },
-      {
-        "step": "03",
-        "title": "Agile development & delivery",
-        "description": "Modular building, continuous testing, and production deployment with simple user guides."
-      },
-      {
-        "step": "04",
-        "title": "Support & evolution",
-        "description": "Warranty, proactive maintenance, and continuous feature expansion as your business scales."
-      }
-    ]
-  },
-  "pricing": {
-    "label": "Investment",
-    "title": "Transparent pricing & plans",
-    "subtitle": "Each project is quoted based on requirements and scope. Here are baseline references.",
-    "featured": "Most requested",
-    "disclaimer": "All values in COP. Every project includes formal contracts, milestone-based payments, and e-invoicing.",
-    "items": [
-      {
-        "name": "Technical Discovery",
-        "amount": "$0",
-        "note": "Free initial assessment",
-        "features": ["Review of technical requirements", "Architecture & timeline estimate", "No commitment"],
-        "ctaLabel": "Book it",
-        "ctaMessage": "Hi David, I want to quote custom software development for my business."
-      },
-      {
-        "name": "Web App / MVP",
-        "amount": "$2 – 4 M",
-        "note": "Project · 50/50 payment",
-        "features": ["Interactive website or working MVP", "Modern frontend + structured backend", "Agile delivery & production go-live", "Initial warranty and support"],
-        "ctaLabel": "Request quote",
-        "ctaMessage": "Hi David, I'm interested in quoting a Web App / MVP."
-      },
-      {
-        "name": "Custom Software",
-        "amount": "$4 – 10 M",
-        "note": "Complete systems · milestone payments",
-        "featured": true,
-        "features": ["Admin panels, quoters, or platforms", "Scalable architecture (Laravel / React / SQL)", "Payment & invoicing integrations", "Milestone-based payments (50/30/20)"],
-        "ctaLabel": "Request quote",
-        "ctaMessage": "Hi David, I'm interested in custom software for my business."
-      },
-      {
-        "name": "Support & Evolution",
-        "amount": "$500K – 1.5M",
-        "note": "Per month · optional",
-        "features": ["Continuous maintenance & upgrades", "New features and modular additions", "Performance & security optimization", "Priority technical support"],
-        "ctaLabel": "Learn more",
-        "ctaMessage": "Hi David, I'd like to learn more about the monthly support plan."
-      }
-    ]
-  },
-  "demo": {
-    "label": "Demo",
-    "title": "Immediate consultation for your software project",
-    "subtitle": "Message me on WhatsApp to evaluate your project. Get instant consultation, scope assessment, and a scheduled technical call.",
-    "cta": "Quote via WhatsApp",
-    "badge": "Interactive simulation",
-    "features": {
-      "speed": {
-        "title": "Instant response in < 2s",
-        "desc": "Immediate consultation and direct technical feasibility analysis for your software."
-      },
-      "ai": {
-        "title": "Clear scope & proposal",
-        "desc": "Initial feature breakdown, recommended tech stack, and budget estimations."
-      },
-      "agenda": {
-        "title": "Technical meeting scheduling",
-        "desc": "We schedule a dedicated session to dive into specs and provide a formal proposal."
-      }
-    }
+      { "value": "5+", "label": "Years full stack" },
+      { "value": "12", "label": "Public repos" },
+      { "value": "Laravel", "label": "React · SQL · TS" },
+      { "value": "Medellín", "label": "Colombia" }
+    ],
+    "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "REST APIs", "Vue", "Git"]
   },
   "about": {
     "label": "About me",
-    "title": "David, full-stack developer specializing in software and web applications",
-    "caption": "Full-stack developer · Laravel & React",
-    "p1": "With 4+ years as a full-stack developer at Movilbox (PHP/Laravel, React, SQL, TypeScript), I build custom web applications, robust backends, and scalable software solving real business needs.",
-    "p2": "My methodology: technical discovery → transparent milestone proposal → agile modular development → long-term software evolution.",
+    "title": "David, full stack developer",
+    "caption": "Full Stack Developer · Laravel & React",
+    "p1": "5+ years as a full stack developer at Movilbox (PHP/Laravel, React, SQL, TypeScript), building web platforms and scalable systems. In two weeks I shipped an average of 2.5 incidents per day to production, all validated and certified before deploy, without falling behind on my sprint.",
+    "p2": "I focus on clean code, solid backend architecture and well-designed APIs. I learn fast and enjoy solving real problems with technology.",
     "highlights": [
-      "4+ years as a full stack developer (PHP/Laravel, React, SQL, TypeScript)",
-      "Specialist in scalable web architectures, robust APIs, and modern UIs",
-      "Registered professional with business license in Colombia",
-      "Formal contract and electronic invoicing for every project"
+      "5+ years as a full stack developer (PHP/Laravel, React, SQL, TypeScript)",
+      "Software and Data Engineering — IU Digital (in progress, start 2027)",
+      "ADSI technologist — SENA",
+      "12 public GitHub repositories with real work"
     ],
-    "ctaWhatsApp": "Message me on WhatsApp",
-    "ctaLinkedIn": "View my LinkedIn"
+    "ctaLInkedIn": "View my LinkedIn"
+  },
+  "projects": {
+    "label": "Projects",
+    "title": "What I've built",
+    "subtitle": "A selection of personal, practice and commercial projects.",
+    "viewCode": "View code",
+    "visit": "View demo",
+    "viewProject": "View project"
   },
   "contact": {
     "label": "Contact",
-    "title": "Have an idea or need custom software for your company?",
-    "subtitle": "Message me on WhatsApp, tell me about your project, and I will prepare a customized technical proposal and estimate.",
-    "cta": "Quote software project",
+    "title": "Let's talk",
+    "subtitle": "An opportunity, a collaboration, or just want to chat about tech? Reach out.",
+    "cta": "Message me on WhatsApp",
     "linkedin": "LinkedIn",
-    "small": "David Agudelo · Medellín, Colombia · Full-Stack Development"
+    "github": "GitHub",
+    "small": "David Agudelo · Medellín, Colombia · Full Stack Developer"
   },
   "footer": {
-    "rights": "© 2026 David Agudelo Valencia · Crafted with passion from Medellín",
+    "rights": "© 2026 David Agudelo Valencia · Made with passion from Medellín",
     "stack": "Laravel · React · TypeScript · SQL",
     "privacy": "Privacy Policy"
   },
   "privacy": {
-    "title": "Privacy Policy & Data Processing",
+    "title": "Privacy and Data Processing Policy",
     "subtitle": "Legal compliance for WhatsApp Business API and Personal Data Protection (Law 1581 of 2012 / Meta Platforms).",
     "lastUpdated": "Last updated: September 2026",
-    "backHome": "Back to Home",
+    "backHome": "Back to home",
     "sections": [
       {
-        "title": "1. Identity of the Data Controller",
-        "content": "The party responsible for processing personal data collected through this website and WhatsApp communication is David Agudelo Valencia (hereinafter 'the Controller' or 'David Agudelo'), an individual based in Medellín, Colombia. Contact email: david.agudelo.valencia@gmail.com. Contact WhatsApp: +57 305 258 0913."
+        "title": "1. Data Controller Identity",
+        "content": "The controller of personal data collected through this website and WhatsApp support is David Agudelo Valencia (hereinafter 'the Owner' or 'David Agudelo'), a natural person domiciled in Medellín, Colombia. Contact email: david.agudelo.valencia@gmail.com. WhatsApp: +57 305 258 0913."
       },
       {
         "title": "2. Purpose of Data Processing",
-        "content": "Data provided voluntarily by users will be processed for the following purposes:",
+        "content": "The data voluntarily provided by the user will be processed for the following purposes:",
         "bullets": [
-          "Immediate response to inquiries, consulting, and quotes regarding custom software development and web applications.",
-          "Scheduling and confirmation of technical discovery sessions and requirements meetings.",
-          "Agile digital response to commercial inquiries and proposals.",
-          "Commercial follow-up and technical support related to evaluated or contracted projects."
+          "Immediate handling of inquiries, advice and quotes about software development and web application services.",
+          "Scheduling and confirmation of technical diagnosis sessions and requirements meetings.",
+          "Agile handling of commercial inquiries and proposals through digital channels.",
+          "Commercial follow-up and technical support related to contracted or evaluated projects."
         ]
       },
       {
         "title": "3. Personal Data Collected",
-        "content": "Through interactions with the website or WhatsApp channels, we only collect necessary information:",
+        "content": "Through interaction with the website or WhatsApp channels, we collect only the necessary data:",
         "bullets": [
           "Mobile phone number (WhatsApp ID).",
-          "Profile name visible on WhatsApp and name provided during the conversation.",
-          "Message content and software requirements sent by the user.",
-          "Technical message delivery metadata (timestamp and delivery status provided by Meta)."
+          "Visible WhatsApp profile name and name provided in the conversation.",
+          "Content of messages and software requirements sent by the user.",
+          "Technical message delivery metadata (date, time and delivery status)."
         ]
       },
       {
-        "title": "4. Meta Platforms Integration & Tech Providers",
-        "content": "For communication, we use the WhatsApp API provided by Meta Platforms, Inc. and secure tools processing requests under rigorous international privacy and security policies. We do not sell, rent, or transfer your personal data to unauthorized third parties."
+        "title": "4. Integration with Meta Platforms and Technology Providers",
+        "content": "For communication we use the WhatsApp API provided by Meta Platforms, Inc. and technology tools that process requests under strict international privacy and security policies. We do not sell, rent or transfer your data to third parties for unauthorized advertising purposes."
       },
       {
-        "title": "5. User Rights (Habeas Data / Law 1581 of 2012)",
-        "content": "Under Colombian legislation (Law 1581 of 2012 and Decree 1377 of 2013) and international data protection standards, you have the right to:",
+        "title": "5. Data Subject Rights (Habeas Data / Law 1581 of 2012)",
+        "content": "Under Colombian law (Law 1581 of 2012 and Decree 1377 of 2013) and international data protection regulations, you have the right to:",
         "bullets": [
-          "Know, update, and rectify your personal data at any time.",
+          "Know, update and rectify your personal data at any time.",
           "Request proof of the authorization granted.",
-          "Be informed about how your personal data has been used.",
-          "Revoke authorization and/or request deletion of your data from our records.",
-          "Access your processed personal data free of charge."
+          "Be informed about how your data has been used.",
+          "Revoke authorization and/or request deletion of your data from our databases.",
+          "Access your personal data subject to processing free of charge."
         ]
       },
       {
         "title": "6. Data Deletion Instructions",
-        "content": "In compliance with Meta Developer Platform requirements and privacy regulations, any user may request immediate and permanent deletion of their personal data via the following channels:",
+        "content": "In compliance with Meta Developer Platform requirements and privacy laws, any user may request the total and immediate deletion of their personal data through the following channels:",
         "bullets": [
-          "Sending an email to david.agudelo.valencia@gmail.com with subject 'Personal Data Deletion' indicating your phone number.",
+          "Sending an email to david.agudelo.valencia@gmail.com with the subject 'Data Deletion' indicating your phone number.",
           "Sending a direct message to our WhatsApp (+57 305 258 0913) with the text 'DELETE MY DATA'."
         ],
-        "footerNote": "Requests will be processed within a maximum of 48 business hours, confirming the irreversible removal of records."
+        "footerNote": "The request will be processed within a maximum of 48 business hours, confirming the irreversible deletion of your records."
       },
       {
         "title": "7. Security and Confidentiality",
-        "content": "We implement technical and organizational measures to protect information against unauthorized access, loss, or alteration. All communication across WhatsApp and the web is encrypted using industry-standard SSL/TLS protocols."
+        "content": "We adopt technical and organizational measures to protect the confidentiality and integrity of information against unauthorized access, loss or alteration. All communication via WhatsApp and web uses encrypted channels with industry-standard SSL/TLS protocols."
       },
       {
-        "title": "8. Amendments to the Privacy Policy",
-        "content": "We reserve the right to update this privacy policy to reflect legislative updates or technical requirements. The active version will always remain accessible at this URL."
+        "title": "8. Changes to the Privacy Policy",
+        "content": "We reserve the right to update this privacy policy to adapt it to legal developments or technical requirements. The current version will always be available at this link."
       }
     ]
   },
   "wa": {
-    "diagnostic": "Hi David, I want to quote custom software development for my business.",
-    "quote": "Hi David, I'm interested in quoting a software project.",
-    "retainer": "Hi David, I'd like information about ongoing software support and maintenance.",
-    "launch": "Hi David, I'm interested in the software development launch offer."
+    "contact": "Hi David, I saw your portfolio and would like to talk."
+  },
+  "demo": {
+    "videoFallback": "Your browser does not support video.",
+    "videoDownload": "Download video"
   },
   "desktop": {
-    "openCta": "View interactive portfolio",
+    "openCta": "Interactive portfolio",
     "closeLabel": "Exit desktop",
+    "wallpapers": {
+      "title": "Change wallpaper",
+      "cat": "Cat",
+      "koi": "Koi pond",
+      "flowers": "Flowers",
+      "gradient": "Gradient"
+    },
     "apps": {
-      "finder": "File Explorer",
+      "finder": "File explorer",
       "email": "Email",
       "whatsapp": "WhatsApp",
       "github": "GitHub",
       "linkedin": "LinkedIn"
     },
-    "emailSubject": "Hi David, writing from your portfolio",
-    "wa": "Hi David, I was exploring your desktop portfolio and I want to quote a development project.",
+    "emailSubject": "Hi David, I'm writing from your portfolio",
+    "wa": "Hi David, I saw your portfolio and would like to talk.",
     "finder": {
-      "windowTitle": "Resume — David Agudelo",
+      "windowTitle": "Profile — David Agudelo",
       "emptyFolder": "This folder is empty",
+      "filesLabel": "files",
       "folders": [
         {
           "id": "about",
-          "name": "About",
+          "name": "About me",
           "notes": [
             {
               "title": "Profile",
-              "body": "Full-stack developer with 4+ years of experience building web applications, administrative panels, and custom software for businesses."
+              "body": "Full stack developer with 5+ years building web apps, admin panels and custom systems."
             }
           ]
         },
@@ -289,12 +170,12 @@
           "name": "Experience",
           "notes": [
             {
-              "title": "Full-stack developer — Movilbox",
-              "body": "4+ years building platforms with PHP/Laravel, React, SQL, and high-traffic, high-availability architectures."
+              "title": "Full stack developer — Movilbox",
+              "body": "5+ years building platforms with PHP/Laravel, React, SQL and high-traffic, high-availability architectures."
             },
             {
-              "title": "Freelance software development",
-              "body": "Custom management systems, web applications, quoting engines, and payment integrations for companies across various industries."
+              "title": "Highlight",
+              "body": "Average of 2.5 incidents per day shipped to production over two weeks, validated and certified before deploy, while keeping up with my sprint."
             }
           ]
         },
@@ -303,8 +184,12 @@
           "name": "Education",
           "notes": [
             {
-              "title": "Continuous learning",
-              "body": "Software engineering, modern architecture patterns, TypeScript, React, Laravel, Cloud deployment, and relational databases."
+              "title": "Software and Data Engineering",
+              "body": "Institución Universitaria Digital de Antioquia (IU Digital) — in progress, start 2027."
+            },
+            {
+              "title": "Technologist in Systems Analysis and Development (ADSI)",
+              "body": "Servicio Nacional de Aprendizaje (SENA) — 2018 – 2020."
             }
           ]
         },
@@ -313,22 +198,8 @@
           "name": "Skills",
           "notes": [
             {
-              "title": "Technical stack",
-              "body": "PHP/Laravel · React · TypeScript · SQL / MySQL · REST APIs · Tailwind CSS · Software Architecture · Git"
-            }
-          ]
-        },
-        {
-          "id": "projects",
-          "name": "Projects",
-          "notes": [
-            {
-              "title": "Custom Systems & Web Dashboards",
-              "body": "Platforms for inventory control, automated invoicing, quoting engines, and business operations management."
-            },
-            {
-              "title": "Web Applications & APIs",
-              "body": "Scalable web developments with interactive interfaces, payment gateway integrations, and optimal performance."
+              "title": "Tech stack",
+              "body": "PHP/Laravel · React · TypeScript · SQL / MySQL · REST APIs · Vue · Tailwind CSS · Software Architecture · Git"
             }
           ]
         },
@@ -338,7 +209,7 @@
           "notes": [
             {
               "title": "WhatsApp",
-              "body": "304 671 0563 — direct quotes and customer care"
+              "body": "+57 305 258 0913"
             },
             {
               "title": "Email",
@@ -347,6 +218,10 @@
             {
               "title": "LinkedIn",
               "body": "/in/david-agudelo-valencia"
+            },
+            {
+              "title": "GitHub",
+              "body": "github.com/DavidAgudeloValencia"
             },
             {
               "title": "Location",
@@ -362,23 +237,23 @@
       "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "Git"]
     },
     "profile": {
-      "title": "FULL-STACK · SOFTWARE DEVELOPMENT",
-      "description": "Full-stack developer with 4+ years crafting web applications and custom systems using PHP/Laravel, React, TypeScript, and SQL.",
+      "title": "FULL-STACK DEVELOPER",
+      "description": "Full stack developer with 5+ years building web apps with PHP/Laravel, React, TypeScript and SQL.",
       "moreAbout": "MORE ABOUT ME"
     },
     "icons": {
       "projects": "Projects",
       "notes": "Notes",
       "publications": "Publications",
-      "cv": "Profile / Resume",
-      "demo": "Demo",
+      "cv": "Profile / CV",
+      "demo": "Contact",
       "gallery": "Gallery"
     },
     "windows": {
       "aboutTitle": "About this desktop",
-      "aboutBody": "Interactive portfolio built with React, Tailwind CSS, and TypeScript. Design, content, and code by David Agudelo Valencia — Medellín, Colombia.",
+      "aboutBody": "Interactive portfolio built with React, Tailwind CSS and TypeScript. Design, content and code by David Agudelo Valencia — Medellín, Colombia.",
       "projectsTitle": "Projects",
-      "notesTitle": "Notes & Architecture",
+      "notesTitle": "Notes & architecture",
       "publicationsTitle": "Publications",
       "publications": [
         {
@@ -387,13 +262,13 @@
         },
         {
           "title": "My GitHub profile",
-          "body": "Code and public projects."
+          "body": "Public code and projects."
         }
       ],
-      "demoTitle": "Project Quote",
+      "demoTitle": "Let's talk",
       "galleryTitle": "Gallery",
       "galleryEmpty": "No projects in the gallery yet.",
-      "demoCta": "Quote via WhatsApp",
+      "demoCta": "Message me on WhatsApp",
       "minimizeLabel": "Minimize",
       "maximizeLabel": "Maximize",
       "restoreLabel": "Restore",
@@ -418,7 +293,7 @@
         "fog": "Fog"
       },
       "music": {
-        "nowPlaying": "Now Playing",
+        "nowPlaying": "Now playing",
         "title": "Music",
         "link": "Open in Spotify",
         "url": "https://open.spotify.com/playlist/47F8GYRkS01waEogPB0ehq"
@@ -428,56 +303,51 @@
       "title": "Notifications",
       "dismiss": "Dismiss",
       "messages": [
-        "Launch offer: agile web app or MVP delivery.",
-        "Free initial discovery: we analyze your system requirements.",
-        "Ongoing software evolution & support plans.",
-        "Custom development with milestone payments (50/30/20).",
-        "Tech stack: Laravel, React, TypeScript, and SQL databases."
+        "Explore my projects: Multi-Tenancy Bot, StorageK, RolHelperX and more.",
+        "5+ years of full stack experience with PHP/Laravel and React.",
+        "I'm studying Software and Data Engineering at IU Digital.",
+        "My code is on GitHub: github.com/DavidAgudeloValencia.",
+        "Stack: Laravel, React, TypeScript and SQL databases."
       ]
     },
     "demoChat": {
       "botName": "David Agudelo",
-      "subtitle": "Software Development · online",
+      "subtitle": "Full Stack Developer · online",
       "typing": "typing",
       "today": "Today",
       "encrypted": "Messages are end-to-end encrypted",
       "placeholder": "Message",
-      "caption": "Immediate and personalized consultation to assess and quote your software or web app.",
+      "caption": "Direct response for opportunities, collaborations, or just chatting about tech.",
       "messages": [
         {
           "from": "user",
-          "text": "Hi David, can you quote custom software development for my business? 💻",
-          "time": "11:47 PM"
+          "text": "Hi David, I saw your portfolio and really liked your work 👋",
+          "time": "11:47 p. m."
         },
         {
           "from": "bot",
-          "text": "Hi! 👋 Gladly! We can advise and quote your software development project.",
-          "time": "11:47 PM"
-        },
-        {
-          "from": "bot",
-          "text": "We build: 1️⃣ Web applications & platforms · 2️⃣ Custom systems (inventory/sales/ERP) · 3️⃣ High-impact web solutions",
-          "time": "11:47 PM"
+          "text": "Hi! Thanks for stopping by. What caught your eye?",
+          "time": "11:47 p. m."
         },
         {
           "from": "user",
-          "text": "I need a custom system to manage sales and inventory 📊",
-          "time": "11:48 PM"
+          "text": "The Multi-Tenancy Bot project looks great, can you tell me more?",
+          "time": "11:48 p. m."
         },
         {
           "from": "bot",
-          "text": "Excellent! We build with modern, scalable stacks (React, Laravel, SQL). What type of company is it?",
-          "time": "11:48 PM"
+          "text": "Sure! It's a multi-tenant WhatsApp agent platform with RAG. I built it with Python and deployed it on Cloudflare.",
+          "time": "11:48 p. m."
         },
         {
           "from": "user",
-          "text": "It's for a distributor and retail store with 3 locations 🏢",
-          "time": "11:48 PM"
+          "text": "Sounds perfect for what we're building. Can we talk about an opportunity?",
+          "time": "11:48 p. m."
         },
         {
           "from": "bot",
-          "text": "Perfect ✔ I have scheduled a technical call for tomorrow at 10 AM to review specs and give you an exact quote.",
-          "time": "11:48 PM"
+          "text": "Absolutely ✔ Reach me here or by email and we'll set up a call.",
+          "time": "11:49 p. m."
         }
       ]
     }

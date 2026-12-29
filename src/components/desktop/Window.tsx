@@ -145,7 +145,7 @@ export function Window({
         ...(maximized
           ? {
               top: "0.25rem",
-              bottom: "4rem",
+              bottom: "5rem",
               left: "0.25rem",
               right: "0.25rem",
               width: "auto",

@@ -1,16 +1,18 @@
-import { useEffect, useState } from "react"
+import { lazy, Suspense, useEffect, useState } from "react"
 import { Header } from "@/components/Header"
 import { Hero } from "@/components/Hero"
-import { LaunchOffer } from "@/components/LaunchOffer"
-import { Services } from "@/components/Services"
-import { Process } from "@/components/Process"
-import { Pricing } from "@/components/Pricing"
-import { Demo } from "@/components/Demo"
 import { About } from "@/components/About"
+import { Projects } from "@/components/Projects"
 import { Contact } from "@/components/Contact"
 import { Footer } from "@/components/Footer"
 import { PrivacyPolicy } from "@/components/PrivacyPolicy"
-import { DesktopView } from "@/components/desktop/DesktopView"
+import { LoadingScreen } from "@/components/desktop/LoadingScreen"
+
+const DesktopView = lazy(() =>
+  import("@/components/desktop/DesktopView").then((m) => ({
+    default: m.DesktopView,
+  })),
+)
 
 export type RouteType = "home" | "privacy" | "portfolio"
 
@@ -82,11 +84,13 @@ function App() {
 
   if (route === "portfolio") {
     return (
-      <DesktopView
-        onClose={() => {
-          navigateTo("/")
-        }}
-      />
+      <Suspense fallback={<LoadingScreen />}>
+        <DesktopView
+          onClose={() => {
+            navigateTo("/")
+          }}
+        />
+      </Suspense>
     )
   }
 
@@ -95,12 +99,8 @@ function App() {
       <Header />
       <main>
         <Hero />
-        <LaunchOffer />
-        <Services />
-        <Process />
-        <Pricing />
-        <Demo />
         <About />
+        <Projects />
         <Contact />
       </main>
       <Footer />

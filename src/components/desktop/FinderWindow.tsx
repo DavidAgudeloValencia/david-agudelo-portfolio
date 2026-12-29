@@ -1,9 +1,40 @@
 import { useState } from "react"
+import type { ComponentType } from "react"
 import { useTranslation } from "react-i18next"
-import { Folder, FolderOpen, StickyNote } from "lucide-react"
+import {
+  Folder,
+  FolderOpen,
+  FileText,
+  Briefcase,
+  GraduationCap,
+  Code2,
+  Mail,
+  MapPin,
+} from "lucide-react"
 import { Window } from "@/components/desktop/Window"
 import { cn } from "@/lib/utils"
+import { GithubIcon, LinkedInIcon, WhatsAppIcon } from "@/components/icons"
 import type { FinderFolder } from "@/components/desktop/types"
+
+type IconType = ComponentType<{ className?: string }>
+
+const FOLDER_ICONS: Record<string, IconType> = {
+  about: FileText,
+  experience: Briefcase,
+  education: GraduationCap,
+  skills: Code2,
+  contact: FileText,
+}
+
+function itemIcon(folderId: string, title: string): IconType {
+  const lower = title.toLowerCase()
+  if (lower.includes("whatsapp")) return WhatsAppIcon as IconType
+  if (lower.includes("email")) return Mail
+  if (lower.includes("linkedin")) return LinkedInIcon as IconType
+  if (lower.includes("github")) return GithubIcon as IconType
+  if (lower.includes("ubicaci") || lower.includes("location")) return MapPin
+  return (FOLDER_ICONS[folderId] ?? FileText) as IconType
+}
 
 export function FinderWindow({
   onClose,
@@ -26,6 +57,7 @@ export function FinderWindow({
   }) as FinderFolder[]
   const [selectedId, setSelectedId] = useState(folders[0]?.id ?? "")
   const selected = folders.find((folder) => folder.id === selectedId)
+  const HeaderIcon = (selected && FOLDER_ICONS[selected.id]) || FileText
 
   return (
     <Window
@@ -36,28 +68,28 @@ export function FinderWindow({
       zIndex={zIndex}
       minimized={minimized}
       active={active}
-      className="h-[min(560px,78vh)] w-[min(720px,95vw)]"
+      className="h-[min(560px,78vh)] w-[min(740px,95vw)]"
     >
-      <div className="flex flex-col sm:flex-row h-full">
-        <aside className="w-full sm:w-40 shrink-0 border-b sm:border-b-0 sm:border-r border-black/10 bg-white/70 p-1.5 sm:p-2 flex sm:flex-col overflow-x-auto sm:overflow-x-visible gap-1 [scrollbar-width:none]">
+      <div className="flex h-full flex-col sm:flex-row">
+        <aside className="w-full shrink-0 gap-1 overflow-x-auto border-b border-black/10 bg-white/70 p-1.5 sm:flex sm:w-40 sm:flex-col sm:overflow-x-visible sm:border-r sm:border-b-0 sm:p-2 [scrollbar-width:none]">
           {folders.map((folder) => {
-            const active = folder.id === selectedId
+            const isActive = folder.id === selectedId
             return (
               <button
                 key={folder.id}
                 type="button"
                 onClick={() => setSelectedId(folder.id)}
                 className={cn(
-                  "flex shrink-0 sm:w-full items-center gap-1.5 sm:gap-2 rounded-md px-2.5 py-1.5 text-left text-[12px] sm:text-[13px] font-medium transition-colors duration-200",
-                  active
+                  "flex shrink-0 items-center gap-1.5 rounded-md px-2.5 py-1.5 text-left text-[12px] font-medium transition-colors duration-200 sm:w-full sm:gap-2 sm:text-[13px]",
+                  isActive
                     ? "bg-[#0b5ed7] text-white shadow-xs"
                     : "text-[#1f2937] hover:bg-black/5",
                 )}
               >
-                {active ? (
-                  <FolderOpen className="size-3.5 sm:size-4 shrink-0" />
+                {isActive ? (
+                  <FolderOpen className="size-3.5 shrink-0 sm:size-4" />
                 ) : (
-                  <Folder className="size-3.5 sm:size-4 shrink-0 text-[#f59e0b]" />
+                  <Folder className="size-3.5 shrink-0 text-[#f59e0b] sm:size-4" />
                 )}
                 <span className="truncate">{folder.name}</span>
               </button>
@@ -65,28 +97,42 @@ export function FinderWindow({
           })}
         </aside>
 
-        <div className="min-w-0 flex-1 overflow-y-auto bg-[#fdf6e3] p-3 sm:p-4">
+        <div className="min-w-0 flex-1 overflow-y-auto bg-[#f4f6f9] p-3 sm:p-4">
           {selected && selected.notes.length > 0 ? (
-            <div className="grid gap-3 sm:gap-4 grid-cols-1 sm:grid-cols-2">
-              {selected.notes.map((note, i) => (
-                <div
-                  key={note.title}
-                  className="rounded-sm border border-[#e4d88f] bg-[#fdf6c9] p-3 sm:p-4 shadow-[0_3px_8px_rgba(0,0,0,0.12)] transition-transform duration-200 hover:rotate-0"
-                  style={{
-                    transform: i % 2 === 0 ? "rotate(-0.5deg)" : "rotate(0.5deg)",
-                  }}
-                >
-                  <div className="flex items-start gap-2">
-                    <StickyNote className="mt-0.5 size-4 shrink-0 text-[#b99b3c]" />
-                    <h4 className="text-[14px] sm:text-[15px] font-semibold text-[#3a3a2a]">
-                      {note.title}
-                    </h4>
-                  </div>
-                  <p className="mt-1.5 sm:mt-2 text-[12px] sm:text-[13px] leading-relaxed break-words text-[#4a4a38]">
-                    {note.body}
-                  </p>
-                </div>
-              ))}
+            <div>
+              <div className="mb-3 flex items-baseline justify-between gap-2 border-b border-black/10 pb-2">
+                <h3 className="flex items-center gap-1.5 text-[13px] font-semibold text-[#1f2937]">
+                  <HeaderIcon className="size-4 text-[#0b5ed7]" />
+                  {selected.name}
+                </h3>
+                <span className="shrink-0 text-[11px] text-[#6b7280]">
+                  {selected.notes.length} {t("desktop.finder.filesLabel")}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                {selected.notes.map((note) => {
+                  const ItemIcon = itemIcon(selected.id, note.title)
+                  return (
+                    <article
+                      key={note.title}
+                      className="flex items-start gap-3 rounded-lg border border-black/10 bg-white p-3 shadow-[0_1px_3px_rgba(0,0,0,0.08)] transition-shadow duration-200 hover:shadow-[0_4px_14px_rgba(0,0,0,0.12)]"
+                    >
+                      <span className="grid size-9 shrink-0 place-items-center rounded-md bg-[#eaf1fd] text-[#0b5ed7]">
+                        <ItemIcon className="size-4" />
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <h4 className="font-mono text-[11.5px] leading-snug font-semibold break-words text-[#1f2937]">
+                          {note.title}
+                        </h4>
+                        <p className="mt-1 text-[12px] leading-relaxed break-words text-[#4b5563]">
+                          {note.body}
+                        </p>
+                      </div>
+                    </article>
+                  )
+                })}
+              </div>
             </div>
           ) : (
             <p className="p-4 text-[13px] text-[#6b7280]">

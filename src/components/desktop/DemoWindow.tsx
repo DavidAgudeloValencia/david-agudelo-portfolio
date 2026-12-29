@@ -1,4 +1,3 @@
-import { useState } from "react"
 import { useTranslation } from "react-i18next"
 import { Button } from "@/components/ui/button"
 import { waLink } from "@/data/content"
@@ -21,7 +20,6 @@ export function DemoWindow({
   active?: boolean
 }) {
   const { t } = useTranslation()
-  const [failed, setFailed] = useState(false)
 
   return (
     <Window
@@ -41,32 +39,10 @@ export function DemoWindow({
         </p>
         <Button
           className="border-[#0b5ed7] text-[#0b5ed7] hover:border-[#3a7bd5] hover:text-[#3a7bd5]"
-          onClick={() => window.open(waLink(t("wa.diagnostic")), "_blank")}
+          onClick={() => window.open(waLink(t("wa.contact")), "_blank")}
         >
           {t("desktop.windows.demoCta")}
         </Button>
-        {!failed && (
-          <div className="w-full overflow-hidden rounded-sm border border-[#e4d88f] bg-[#fdf6c9] p-1">
-            <video
-              src="/demo.mp4"
-              poster="/demo-poster.png"
-              className="aspect-video size-full object-contain"
-              autoPlay
-              muted
-              loop
-              playsInline
-              controls
-              preload="metadata"
-              onError={() => setFailed(true)}
-            >
-              {t("demo.videoFallback")}{" "}
-              <a href="/demo.mp4" className="text-[#0b5ed7]">
-                {t("demo.videoDownload")}
-              </a>
-              .
-            </video>
-          </div>
-        )}
       </div>
     </Window>
   )

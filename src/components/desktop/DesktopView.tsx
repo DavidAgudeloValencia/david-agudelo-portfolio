@@ -1,16 +1,11 @@
-import { useEffect, useRef, useState } from "react"
+import { lazy, Suspense, useEffect, useRef, useState } from "react"
 import { useTranslation } from "react-i18next"
 import { Sparkles, X } from "lucide-react"
-import { Wallpaper } from "@/components/desktop/Wallpaper"
+import { Wallpaper, WALLPAPER_IDS, type WallpaperId } from "@/components/desktop/Wallpaper"
 import { Taskbar } from "@/components/desktop/Taskbar"
 import { ProfileSection } from "@/components/desktop/ProfileSection"
 import { DesktopIcons } from "@/components/desktop/DesktopIcons"
 import { LeftPanel } from "@/components/desktop/LeftPanel"
-import { FinderWindow } from "@/components/desktop/FinderWindow"
-import { InfoWindow } from "@/components/desktop/InfoWindow"
-import { PublicationsWindow } from "@/components/desktop/PublicationsWindow"
-import { DemoWindow } from "@/components/desktop/DemoWindow"
-import { GalleryWindow } from "@/components/desktop/GalleryWindow"
 import {
   ClockWidget,
   MusicWidget,
@@ -31,6 +26,46 @@ import {
 } from "@/components/icons"
 import { SITE, waLink } from "@/data/content"
 import type { FinderFolder } from "@/components/desktop/types"
+import { cn } from "@/lib/utils"
+
+const FinderWindow = lazy(() =>
+  import("@/components/desktop/FinderWindow").then((m) => ({
+    default: m.FinderWindow,
+  })),
+)
+const InfoWindow = lazy(() =>
+  import("@/components/desktop/InfoWindow").then((m) => ({
+    default: m.InfoWindow,
+  })),
+)
+const PublicationsWindow = lazy(() =>
+  import("@/components/desktop/PublicationsWindow").then((m) => ({
+    default: m.PublicationsWindow,
+  })),
+)
+const DemoWindow = lazy(() =>
+  import("@/components/desktop/DemoWindow").then((m) => ({
+    default: m.DemoWindow,
+  })),
+)
+const GalleryWindow = lazy(() =>
+  import("@/components/desktop/GalleryWindow").then((m) => ({
+    default: m.GalleryWindow,
+  })),
+)
+const ProjectsWindow = lazy(() =>
+  import("@/components/desktop/ProjectsWindow").then((m) => ({
+    default: m.ProjectsWindow,
+  })),
+)
+
+function WindowSkeleton() {
+  return (
+    <div className="absolute left-1/2 top-1/2 z-30 flex h-40 w-64 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-xl border border-black/10 bg-white/95 shadow-xl">
+      <span className="size-6 animate-spin rounded-full border-2 border-black/15 border-t-[#0b5ed7]" />
+    </div>
+  )
+}
 
 type WinState = { z: number; minimized: boolean }
 
@@ -42,6 +77,13 @@ export function DesktopView({ onClose }: { onClose: () => void }) {
   const { t } = useTranslation()
   const folders = useFolders(t)
   const [windows, setWindows] = useState<Record<string, WinState>>({})
+  const [wallpaper, setWallpaper] = useState<WallpaperId>(() => {
+    const saved = localStorage.getItem("desktop-wallpaper")
+    return (WALLPAPER_IDS as string[]).includes(saved ?? "")
+      ? (saved as WallpaperId)
+      : "cat"
+  })
+  const [wpMenu, setWpMenu] = useState<{ x: number; y: number } | null>(null)
   const zCounter = useRef(20)
   const [notification, setNotification] = useState<string | null>(null)
   const notificationMessages = t("desktop.notifications.messages", {
@@ -60,6 +102,14 @@ export function DesktopView({ onClose }: { onClose: () => void }) {
       document.body.style.overflow = previousOverflow
     }
   }, [onClose])
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("desktop-wallpaper", wallpaper)
+    } catch {
+      // localStorage no disponible (modo privado)
+    }
+  }, [wallpaper])
 
   useEffect(() => {
     const timers: number[] = []
@@ -203,8 +253,23 @@ export function DesktopView({ onClose }: { onClose: () => void }) {
   }
 
   return (
-    <div className="desktop-base fixed inset-0 z-50 overflow-hidden bg-[#3a7bd5]">
-      <Wallpaper />
+    <div
+      className="desktop-base fixed inset-0 z-50 overflow-hidden bg-[#3a7bd5]"
+      onContextMenu={(e) => {
+        e.preventDefault()
+        setWpMenu({ x: e.clientX, y: e.clientY })
+      }}
+    >
+      <Wallpaper wallpaper={wallpaper} />
+
+      <button
+        type="button"
+        aria-label={t("desktop.wallpapers.title")}
+        onClick={(e) => setWpMenu({ x: e.clientX, y: e.clientY + 36 })}
+        className="absolute left-3 top-3 z-30 flex size-9 items-center justify-center rounded-xl border border-white/50 bg-white/60 text-[16px] shadow-[0_6px_16px_rgba(0,0,0,0.25)] backdrop-blur-xl transition-transform duration-150 hover:scale-105"
+      >
+        🎨
+      </button>
 
       <ProfileSection onOpenCv={() => openWindow("finder")} />
       <LeftPanel />
@@ -246,37 +311,85 @@ export function DesktopView({ onClose }: { onClose: () => void }) {
         </div>
       )}
 
-      {windows.about && (
-        <InfoWindow
-          {...winProps("about")}
-          title={t("desktop.windows.aboutTitle")}
-          notes={[{ title: t("desktop.windows.aboutTitle"), body: t("desktop.windows.aboutBody") }]}
-        />
+      <Suspense fallback={<WindowSkeleton />}>
+        {windows.about && (
+          <InfoWindow
+            {...winProps("about")}
+            title={t("desktop.windows.aboutTitle")}
+            notes={[{ title: t("desktop.windows.aboutTitle"), body: t("desktop.windows.aboutBody") }]}
+          />
+        )}
+        {windows.finder && <FinderWindow {...winProps("finder")} />}
+        {windows.projects && <ProjectsWindow {...winProps("projects")} />}
+        {windows.notes && (
+          <InfoWindow
+            {...winProps("notes")}
+            title={t("desktop.windows.notesTitle")}
+            notes={[...(byId("about")?.notes ?? []), ...(byId("skills")?.notes ?? [])]}
+          />
+        )}
+        {windows.publications && <PublicationsWindow {...winProps("publications")} />}
+        {windows.demo && <DemoWindow {...winProps("demo")} />}
+        {windows.gallery && <GalleryWindow {...winProps("gallery")} />}
+      </Suspense>
+
+      {wpMenu && (
+        <>
+          <div
+            className="fixed inset-0 z-[60]"
+            onClick={() => setWpMenu(null)}
+            onContextMenu={(e) => {
+              e.preventDefault()
+              setWpMenu(null)
+            }}
+          />
+          <div
+            className="fixed z-[70] w-52 overflow-hidden rounded-xl border border-black/10 bg-white/95 shadow-[0_16px_40px_rgba(0,0,0,0.3)] backdrop-blur-xl"
+            style={{
+              left: Math.min(wpMenu.x, window.innerWidth - 220),
+              top: Math.min(wpMenu.y, window.innerHeight - 190),
+            }}
+          >
+            <p className="border-b border-black/10 px-3 py-2 text-[12px] font-semibold text-[#1f2937]">
+              {t("desktop.wallpapers.title")}
+            </p>
+            <div className="p-1.5">
+              {WALLPAPER_IDS.map((id) => (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => {
+                    setWallpaper(id)
+                    setWpMenu(null)
+                  }}
+                  className={cn(
+                    "flex w-full items-center gap-2 rounded-md px-3 py-2 text-left text-[13px] transition-colors duration-150 hover:bg-black/5",
+                    wallpaper === id
+                      ? "font-semibold text-[#0b5ed7]"
+                      : "text-[#1f2937]",
+                  )}
+                >
+                  <span
+                    className={cn(
+                      "size-1.5 rounded-full",
+                      wallpaper === id ? "bg-[#0b5ed7]" : "bg-transparent",
+                    )}
+                  />
+                  {t(`desktop.wallpapers.${id}`)}
+                </button>
+              ))}
+            </div>
+          </div>
+        </>
       )}
-      {windows.finder && <FinderWindow {...winProps("finder")} />}
-      {windows.projects && (
-        <InfoWindow
-          {...winProps("projects")}
-          title={t("desktop.windows.projectsTitle")}
-          notes={byId("projects")?.notes ?? []}
-        />
-      )}
-      {windows.notes && (
-        <InfoWindow
-          {...winProps("notes")}
-          title={t("desktop.windows.notesTitle")}
-          notes={[...(byId("about")?.notes ?? []), ...(byId("skills")?.notes ?? [])]}
-        />
-      )}
-      {windows.publications && <PublicationsWindow {...winProps("publications")} />}
-      {windows.demo && <DemoWindow {...winProps("demo")} />}
-      {windows.gallery && <GalleryWindow {...winProps("gallery")} />}
 
       <Taskbar
         apps={apps}
         techApps={techApps}
         windows={windows}
         activeId={activeId}
+        wallpaper={wallpaper}
+        onWallpaperChange={setWallpaper}
         onAppClick={handleAppClick}
         onOpenWindow={openWindow}
         onClose={onClose}

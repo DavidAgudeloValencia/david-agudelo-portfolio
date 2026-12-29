@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next"
-import { LinkedInIcon } from "@/components/icons"
+import { GithubIcon, LinkedInIcon } from "@/components/icons"
 import { SITE } from "@/data/content"
 import { navigateTo } from "@/App"
 
@@ -36,6 +36,15 @@ export function Footer() {
             className="text-bone-white/80 no-underline transition-colors duration-300 hover:text-fog-blue"
           >
             {t("footer.privacy")}
+          </a>
+          <a
+            href={SITE.github}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub de David Agudelo"
+            className="text-bone-white no-underline transition-colors duration-500 ease-[cubic-bezier(0.52,0.01,0,1)] hover:text-fog-blue"
+          >
+            <GithubIcon className="size-4" />
           </a>
           <a
             href={SITE.linkedin}

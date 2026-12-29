@@ -4,6 +4,7 @@ import { Folder, Info, Layers, MonitorPlay, Power, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { LinkedInIcon } from "@/components/icons"
 import { SITE } from "@/data/content"
+import { WALLPAPER_IDS, type WallpaperId } from "@/components/desktop/Wallpaper"
 
 type WinState = { z: number; minimized: boolean }
 
@@ -30,6 +31,8 @@ export function Taskbar({
   techApps,
   windows,
   activeId,
+  wallpaper,
+  onWallpaperChange,
   onAppClick,
   onOpenWindow,
   onClose,
@@ -38,6 +41,8 @@ export function Taskbar({
   techApps: TaskbarApp[]
   windows: Record<string, WinState>
   activeId: string | null
+  wallpaper: WallpaperId
+  onWallpaperChange: (id: WallpaperId) => void
   onAppClick: (id: string) => void
   onOpenWindow: (id: string) => void
   onClose: () => void
@@ -120,6 +125,36 @@ export function Taskbar({
                   >
                     {item.icon}
                     {item.label}
+                  </button>
+                ))}
+              </div>
+              <div className="mx-2 h-px bg-black/10" />
+              <p className="px-3 pt-2 pb-1 text-[11px] font-semibold uppercase tracking-wider text-[#4b5563]">
+                {t("desktop.wallpapers.title")}
+              </p>
+              <div className="p-2 pt-0.5">
+                {WALLPAPER_IDS.map((id) => (
+                  <button
+                    key={id}
+                    type="button"
+                    onClick={() => {
+                      onWallpaperChange(id)
+                      setStartOpen(false)
+                    }}
+                    className={cn(
+                      "flex w-full items-center gap-2 rounded-md px-3 py-1.5 text-left text-[13px] transition-colors duration-150",
+                      wallpaper === id
+                        ? "bg-[#0b5ed7]/10 font-semibold text-[#0b5ed7]"
+                        : "text-[#1f2937] hover:bg-[#0b5ed7] hover:text-white",
+                    )}
+                  >
+                    <span
+                      className={cn(
+                        "size-1.5 rounded-full",
+                        wallpaper === id ? "bg-[#0b5ed7]" : "bg-[#9ca3af]",
+                      )}
+                    />
+                    {t(`desktop.wallpapers.${id}`)}
                   </button>
                 ))}
               </div>

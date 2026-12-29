@@ -38,4 +38,6 @@ promp_demo_whatsapp.md
 
 # Frames fuente del wallpaper (solo locales; regenerar con npm run catbg)
 /cat_bg/
+# Video vertical antiguo de flores (sin uso: el fondo de flores es canvas)
+/public/flowers_bg/
 output/
