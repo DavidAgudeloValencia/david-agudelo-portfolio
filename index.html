@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="is-booting">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -78,8 +78,157 @@
         ]
       }
     </script>
+
+    <style>
+      html.is-booting body {
+        overflow: hidden;
+      }
+      #boot-screen {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background-color: #1b1c1a;
+        background-image:
+          radial-gradient(620px 420px at 50% 18%, rgba(255, 239, 196, 0.14), transparent 70%),
+          radial-gradient(820px 520px at 50% 118%, rgba(0, 0, 0, 0.55), transparent 70%);
+        color: #ece7da;
+        transition:
+          opacity 0.35s ease,
+          visibility 0.35s ease;
+      }
+      #boot-screen.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .boot-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 24px;
+        text-align: center;
+      }
+      .boot-pin {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 34% 30%, #ff8a7a, #c41e2e 52%, #6f0d15 100%);
+        box-shadow:
+          0 3px 5px rgba(0, 0, 0, 0.55),
+          inset 0 1px 1px rgba(255, 255, 255, 0.45);
+      }
+      .boot-name {
+        margin-top: 4px;
+        font-family: "Archivo", "Arial Narrow", Arial, sans-serif;
+        font-weight: 800;
+        font-stretch: 66%;
+        font-size: clamp(30px, 7vw, 46px);
+        line-height: 0.92;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+      }
+      .boot-caption {
+        font-family: "Courier Prime", "Courier New", ui-monospace, monospace;
+        font-size: 12.5px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(236, 231, 218, 0.7);
+      }
+      .boot-thread {
+        position: relative;
+        width: 176px;
+        height: 16px;
+        margin-top: 10px;
+        overflow: hidden;
+      }
+      .boot-thread::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 2px;
+        margin-top: -1px;
+        background: linear-gradient(
+          90deg,
+          rgba(196, 30, 46, 0),
+          #c41e2e 14%,
+          #c41e2e 86%,
+          rgba(196, 30, 46, 0)
+        );
+      }
+      .boot-thread::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 54px;
+        height: 2px;
+        margin-top: -1px;
+        background: linear-gradient(
+          90deg,
+          rgba(236, 231, 218, 0),
+          #ece7da,
+          rgba(236, 231, 218, 0)
+        );
+        animation: boot-thread-run 1.35s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      }
+      @keyframes boot-thread-run {
+        from {
+          transform: translateX(-56px);
+        }
+        to {
+          transform: translateX(176px);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #boot-screen {
+          transition: none;
+        }
+        .boot-thread::after {
+          animation: none;
+          transform: translateX(60px);
+        }
+      }
+    </style>
+    <noscript>
+      <style>
+        html.is-booting body {
+          overflow: auto;
+        }
+        #boot-screen {
+          display: none;
+        }
+      </style>
+    </noscript>
   </head>
   <body>
+    <div id="boot-screen" role="status" aria-live="polite">
+      <div class="boot-inner">
+        <span class="boot-pin" aria-hidden="true"></span>
+        <p class="boot-name">David Agudelo</p>
+        <p class="boot-caption" id="boot-caption">Abriendo el expediente</p>
+        <div class="boot-thread" aria-hidden="true"></div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("vitrina-lang") === "en") {
+            var caption = document.getElementById("boot-caption");
+            if (caption) caption.textContent = "Opening the case file";
+          }
+        } catch (e) {}
+        window.setTimeout(function () {
+          var boot = document.getElementById("boot-screen");
+          if (boot) boot.classList.add("is-hidden");
+          document.documentElement.classList.remove("is-booting");
+        }, 12000);
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
