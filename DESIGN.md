@@ -1,418 +1,333 @@
-# Vivid+Co — Style Reference
-> prismatic light through obsidian
-
-**Theme:** dark
-
-Vivid+Co operates in a cinematic dark void: near-black canvas at #101010–#495764, punctuated by a single near-white off-white (#fffdf9) used for nearly all type and UI chrome. Typography is an editorial brutalist system: SuisseIntl weight 400 as the workhorse, with massive uppercase condensed display headlines (SuisseIntlCond at 80–130px, tight 0.9 leading, -0.03em tracking) where authority comes from scale and condensation rather than weight. The signature device is the chromatic-prism hero rendering: RGB-split blocks of saturated red/green/blue light bleeding through glass cubes, breaking an otherwise monochrome surface. Layout is centered and roomy on an 8px grid; nav, body, and links all wear the same #fffdf9 color with no separate accent button, no fills, and zero shadows — differentiation happens through spacing, scale, and the rainbow artifact that acts as the brand's only chromatic voice.
-
-## Tokens — Colors
-
-| Name | Value | Token | Role |
-|------|-------|-------|------|
-| Bone White | `#fffdf9` | `--color-bone-white` | Primary text, nav labels, link color, heading fill — the near-white that occupies every typographic surface across the dark canvas |
-| Obsidian | `#101010` | `--color-obsidian` | Page canvas, background fill for hero and section bands — the deep black the prism artifact sits inside |
-| Graphite Veil | `#495764` | `--color-graphite-veil` | Dominant surface behind headings and content blocks — a cool dark slate that gives the canvas depth without flat black |
-| Ash Border | `#403f3f` | `--color-ash-border` | Hairline divider and card outline — barely visible, used at 1px to separate rows without competing with type |
-| Fog Blue | `#6f879c` | `--color-fog-blue` | Muted secondary text and ghost-button labels (3.7:1 contrast) — service-category labels like Strategy, Creative, Communications + marketing read as de-emphasized metadata |
-| Pure Black | `#000000` | `--color-pure-black` | Decorative SVG icon and illustration fill — used in the prism artwork and icon glyphs; not a background |
-| Prism Red | `#ff2a2a` | `--color-prism-red` | Chromatic dispersion accent — one channel of the RGB-split prism hero artifact; appears only inside the brand illustration, not as a UI token |
-| Prism Cyan | `#2a7fff` | `--color-prism-cyan` | Chromatic dispersion accent — blue channel of the RGB-split prism, paired with red and green to create the signature caustics effect |
-| Prism Lime | `#2aff2a` | `--color-prism-lime` | Chromatic dispersion accent — green channel of the RGB-split prism artifact |
-
-## Tokens — Typography
-
-### SuisseIntlCond — Display headlines — massive uppercase condensed at extreme sizes with tight 0.9 line-height creates the editorial brutalist voice; all-caps treatment amplifies authority · `--font-suisseintlcond`
-- **Substitute:** Anton, Bebas Neue, Barlow Condensed Bold
-- **Weights:** 700
-- **Sizes:** 48px, 64px, 80px, 130px
-- **Line height:** 0.90
-- **Letter spacing:** -0.0300em
-- **Role:** Display headlines — massive uppercase condensed at extreme sizes with tight 0.9 line-height creates the editorial brutalist voice; all-caps treatment amplifies authority
+# DESIGN.md: El caso David Agudelo
 
-### SuisseIntl — Body text, nav, subheads, buttons, cards — the workhorse neo-grotesque that handles 90% of UI; weight 450 (a non-standard intermediate) carries mid-emphasis; 40px/450 uppercase serves as secondary headlines · `--font-suisseintl`
-- **Substitute:** Inter, Söhne, Neue Haas Grotesk
-- **Weights:** 400, 450, 500
-- **Sizes:** 14px, 16px, 18px, 20px, 28px, 40px
-- **Line height:** 1.10, 1.14, 1.20, 1.25, 1.30, 1.33
-- **Letter spacing:** -0.0300em, -0.0200em, -0.0110em, -0.0100em
-- **Role:** Body text, nav, subheads, buttons, cards — the workhorse neo-grotesque that handles 90% of UI; weight 450 (a non-standard intermediate) carries mid-emphasis; 40px/450 uppercase serves as secondary headlines
+Guía visual, de contenido y de movimiento para davidagudelo.com. Reemplaza al `DESIGN.md` actual del repositorio, que es una referencia de estilo de otra marca (Vivid+Co).
 
-### SuisseIntlMono — Labels, tags, technical meta, small captions — monospace at 12px for system-level micro-copy and numbered annotations · `--font-suisseintlmono`
-- **Substitute:** JetBrains Mono, IBM Plex Mono, Geist Mono
-- **Weights:** 400
-- **Sizes:** 12px
-- **Line height:** 1.30, 1.60
-- **Letter spacing:** -0.0300em
-- **Role:** Labels, tags, technical meta, small captions — monospace at 12px for system-level micro-copy and numbered annotations
+---
 
-### Type Scale
+## 1. Concepto
 
-| Role | Size | Line Height | Letter Spacing | Token |
-|------|------|-------------|----------------|-------|
-| caption | 12px | 1.6 | -0.36px | `--text-caption` |
-| body-sm | 14px | 1.3 | -0.154px | `--text-body-sm` |
-| body | 16px | 1.25 | — | `--text-body` |
-| subheading | 18px | 1.33 | — | `--text-subheading` |
-| subheading-lg | 20px | 1.2 | — | `--text-subheading-lg` |
-| heading-sm | 28px | 1.3 | -0.84px | `--text-heading-sm` |
-| heading | 40px | 1.1 | -0.8px | `--text-heading` |
-| heading-lg | 48px | 0.9 | -1.44px | `--text-heading-lg` |
-| display | 80px | 0.9 | -2.4px | `--text-display` |
-| display-xl | 130px | 0.9 | -3.9px | `--text-display-xl` |
+**Un tablero de investigación sobre David. El visitante sigue el hilo rojo y descubre, prueba por prueba, cómo trabaja.**
 
-## Tokens — Spacing & Shapes
+El hilo no es decoración. Representa lo que hace un backend developer: seguir el recorrido de una petición hasta encontrar qué pasa en cada paso.
 
-**Base unit:** 8px
+### Principios
 
-**Density:** comfortable
+1. **Cada afirmación tiene una prueba.** Nada de "apasionado" o "proactivo". Cada ficha enlaza a un repositorio, una demo, una captura o una cifra real.
+2. **Un solo protagonista: el hilo.** Es lo que la gente debe recordar. Lo demás (papel, chinches, sellos) acompaña sin competir.
+3. **Primero se entiende, después impresiona.** En 5 segundos, sin scroll ni animación, se lee quién eres, qué haces y cómo contactarte.
+4. **Investigador, no criminal.** Se usa "persona de interés", "evidencia" y "caso". Se evitan "fugitivo", "sospechoso" y "confidencial", porque un reclutador no debe asociarte con eso.
 
-### Spacing Scale
+### Audiencia (supuesto de esta guía)
 
-| Name | Value | Token |
-|------|-------|-------|
-| 8 | 8px | `--spacing-8` |
-| 16 | 16px | `--spacing-16` |
-| 24 | 24px | `--spacing-24` |
-| 40 | 40px | `--spacing-40` |
-| 64 | 64px | `--spacing-64` |
-| 80 | 80px | `--spacing-80` |
-| 96 | 96px | `--spacing-96` |
+1. Principal: reclutadores y líderes técnicos.
+2. Secundaria: clientes que necesitan software a la medida.
 
-### Border Radius
+Si tu prioridad es vender servicios, cambian el hero y el cierre.
 
-| Element | Value |
-|---------|-------|
-| nav | 5px |
-| tags | 9999px |
-| cards | 15px |
-| buttons | 0px |
+---
 
-### Layout
+## 2. Lenguaje visual
 
-- **Page max-width:** 1440px
-- **Section gap:** 108px
-- **Card padding:** 20px
-- **Element gap:** 7px
+### Color
 
-## Components
+La escena es una pared oscura iluminada por una sola lámpara, con un corcho y papeles encima.
 
-### Ghost Nav Button
-**Role:** Primary navigation item (EXPERTISE, WORK, TEAM, CAREERS)
+| Token | Hex | Uso |
+|---|---|---|
+| `--wall` | `#1B1C1A` | Fondo de la página |
+| `--kraft` | `#B28B62` | Carpetas y cartón |
+| `--paper` | `#ECE7DA` | Fichas y expedientes. Superficie principal de lectura |
+| `--ink` | `#181613` | Texto sobre papel, kraft y notas |
+| `--thread` | `#C41E2E` | Hilo, chinches, sellos y botón principal |
+| `--note` | `#EBCB58` | Notas adhesivas y resaltado |
+| `--blue` | `#24427A` | Enlaces sobre papel y chinches secundarias |
 
-Transparent fill, #fffdf9 text, 0px radius, no padding, uppercase Neue Montreal 14–15px. No underline, no border — letterforms alone carry identification.
+Contraste verificado (WCAG):
 
-### Outlined Contact Button
-**Role:** Sole outlined call-to-action in the nav
-
-Transparent fill, 1px solid #fffdf9 border, 5px radius, padding 9px 15px, uppercase 14px #fffdf9 text. The only bordered element in the header.
-
-### Ghost Service Label
-**Role:** Service-category metadata (Strategy, Creative, Communications + marketing)
-
-Transparent fill, #6f879c text, 0px radius, 20px padding-top, 30px padding-bottom, 20px Neue Montreal. Reads as de-emphasized taxonomy — sits below case-study titles.
-
-### Display Headline Block
-**Role:** Hero statement (We are Storytellers..., Putting the pieces together...)
-
-Neue Montreal weight 400 at 105–136px, line-height 1.00, letter-spacing -0.02em, color #fffdf9. Stacks across multiple lines; occupies 50–60% of viewport height. No font-weight override — scale alone creates hierarchy.
-
-### Hero Lead Paragraph
-**Role:** Subtitle below display headline
-
-Neue Montreal 400 at 18–22px, line-height 1.5, #fffdf9, max-width ~440px. Aligns left beneath the prism artifact, never full-width.
-
-### Prism Artifact
-**Role:** Signature brand illustration — geometric figures with RGB-split caustics
-
-A field of basic geometric figures — circles, squares, triangles, diamonds, hexagons and rings — in varied sizes filling the hero canvas, rendered with #000000 cores, #fffdf9 specular highlights, and red/cyan/green channel-offset edges that bleed saturated color. No shadow — the chromatic dispersion is the visual depth.
-
-### Section Heading
-**Role:** In-section statement (Building brand value is our singular mission.)
-
-Neue Montreal 400 at 18–22px, #fffdf9, max-width ~440px, left-aligned above the larger display headline that follows.
-
-### Footer Hairline Divider
-**Role:** 1px separator above footer copy
-
-1px solid #403f3f line, full-width, 15px margin-top. The only border-color token used in the system.
-
-### Case Study Title Link
-**Role:** Project/work listing headline
-
-Neue Montreal 400 at 33px, #fffdf9, letter-spacing -0.01em, line-height 1.2. Hover state likely color-shifts to #6f879c — no underline, no background change.
-
-### Eyebrow Label
-**Role:** Section opener or category tag (uppercase)
-
-Neue Montreal 400 at 32px or 17px, uppercase, line-height 1.01–1.5, letter-spacing +0.02em at 17px. All-caps treatment without weight 700 — restraint over shouting.
-
-### Rounded Pill Tag
-**Role:** Sole radius-9999px element — possibly a status indicator or metadata chip
-
-9999px border-radius, 15px radius also appears for card corners. Used sparingly; most of the UI is square-edged.
-
-## Do's and Don'ts
-
-### Do
-- Use #fffdf9 for all text and interactive elements on the dark canvas — never introduce a second text color unless it is #6f879c for de-emphasized metadata.
-- Let scale carry hierarchy: pair the 130px uppercase condensed display with 16px body at an 8× ratio rather than bolding the body to compensate.
-- Hold SuisseIntl (Inter) weight 400 as the default; reserve weight 450 for mid-emphasis (40px/450 uppercase secondary headlines, 28px section subheads).
-- Set display headlines in SuisseIntlCond (Anton) at line-height 0.90 with -0.03em letter-spacing and all-caps treatment — the editorial brutalist voice.
-- Use 0px border-radius for buttons and most cards — the prism artwork supplies all the visual softness the system needs.
-- Center hero compositions vertically and horizontally, leaving ~50% viewport height for the headline block.
-- Apply the prism artifact at full scale as the only chromatic element; never dilute it with accent buttons or colored badges.
-
-### Don't
-- Don't introduce filled buttons, gradients, or saturated action colors — the system has no distinct primary action color and the nav's outlined Contact button is the only bordered UI element.
-- Don't use weight 600–800 for headlines; authority comes from size (80–130px), not stroke weight.
-- Don't apply box-shadows to cards or nav — depth comes from the Prism artifact and the slate-to-black canvas gradient.
-- Don't add line-heights above 1.25 to body text; the tight 0.90 leading at display sizes is a signature.
-- Don't use SuisseIntlCond for mixed-case sentences below 48px — the condensed voice lives only in massive uppercase display.
-- Don't split the prism colors into separate UI tokens — RGB red/cyan/green only exist inside the artifact.
-- Don't lighten the canvas past #495764 or the slate-to-black contrast that makes #fffdf9 type read will collapse.
-
-## Surfaces
-
-| Level | Name | Value | Purpose |
-|-------|------|-------|---------|
-| 0 | Obsidian Canvas | `#101010` | Deepest page background — hero void, full-bleed sections |
-| 1 | Graphite Veil | `#495764` | Primary content surface — content bands sit on this slightly lighter slate |
-| 2 | Bone Card | `#fffdf9` | Rare inverted cards (when used) — near-white surface that flips the type to dark |
-
-## Elevation
-
-Flat by design. The system uses zero box-shadows — depth is implied solely through the contrast between #101010, #495764, and the Prism artifact's chromatic edges. Borders are 1px solid at #403f3f and only used for the Contact button and footer divider. Elevation is non-existent because the prism artwork is the only element that needs to feel three-dimensional.
-
-## Imagery
-
-Single hero artifact dominates: a field of basic geometric figures (circles, squares, triangles, diamonds, hexagons, rings) in varied sizes filling the screen, with RGB-split chromatic aberration edges. No photography, no human imagery, no product shots. The prism IS the brand image — everything else is monochrome typography on dark canvas. Iconography is minimal: thin-line navigation labels and a small cursor/glyph accent (area 142765) at the end of one headline suggest a single 16px monoline icon. No illustrations, no decorative patterns, no textures.
-
-## Layout
-
-Full-bleed dark canvas with a single max-width ~1440px content column. Hero pattern: centered prism artifact with overlapping headline (text crosses the cubes) and left-aligned subtitle beneath. Navigation sits in a thin top bar with the wordmark left, four ghost links right, and an outlined Contact button terminating the row. Section rhythm alternates between full-viewport-height hero panels and narrower content bands at ~108px gaps. Content arrangement is asymmetric: the prism artifact anchors the visual center while headlines wrap around it. Single-column text blocks max out around 440px width; no multi-column grids, no card matrices, no pricing tables. Footer is a thin hairline-divided band with two columns of metadata.
-
-## Agent Prompt Guide
-
-Quick Color Reference:
-- text: #fffdf9
-- background: #101010 (canvas) / #495764 (surface)
-- border: #403f3f (hairline) / #fffdf9 (button only)
-- muted text: #6f879c
-- accent: #ff2a2a / #2a7fff / #2aff2a (prism only — never on UI)
-- primary action: no distinct CTA color
-
-Example Component Prompts:
-1. Hero section: #101010 canvas filling viewport. Prism artifact (16 glass geometric figures with #000000 cores and RGB-split #ff2a2a/#2a7fff/#2aff2a edges — circles, squares, triangles, diamonds, hexagons and rings of different sizes filling the screen) behind the content. Headline 'We are Storytellers Strat egists Crea tives Market ers Tech nologists' at 136px Neue Montreal weight 400, #fffdf9, line-height 1.00, letter-spacing -2.72px, wrapping across the figures. Subtitle at 22px weight 400 #fffdf9, max-width 440px, left-aligned below.
-2. Ghost navigation button: transparent fill, #fffdf9 text, uppercase Neue Montreal 14px, 0px radius, 0px padding. Hover transitions color only via 0.5s cubic-bezier(0.52,0.01,0,1).
-3. Outlined Contact button: transparent fill, 1px solid #fffdf9 border, 5px radius, 9px 15px padding, uppercase 14px #fffdf9 text. Only bordered element in the header.
-4. Case-study title link: Neue Montreal 400 at 33px, #fffdf9, letter-spacing -0.33px, line-height 1.2, no underline. Below it a Fog Blue (#6f879c) service label at 20px with 20px padding-top and 30px padding-bottom.
-5. Footer divider: 1px solid #403f3f line, full-width, 15px margin-top. Footer metadata at 14–18px #fffdf9 in a two-column row.
-
-## Motion Philosophy
-
-Expressive but restrained. Default duration 0.5s with ease for most transitions, but the signature curve cubic-bezier(0.52, 0.01, 0, 1) (150 occurrences) drives all meaningful state changes — a slow start and decisive stop, like optical focus pulling. Transform and opacity carry 90% of transitions; border-color and color handle the remaining 10%. One named animation kVfqLU runs at 6.65s — likely the prism artifact's slow chromatic shimmer. Avoid springs, bounces, or scale-pop effects; the system's confidence reads through stillness, not motion.
-
-## Similar Brands
-
-- **Giant Ant** — Same monochrome-dark-canvas agency treatment with oversized weight-400 display type and zero filled buttons
-- **Resn** — Both rely on a single signature 3D artifact as the brand image and pair it with near-white type on near-black canvas
-- **Active Theory** — Dark-mode creative-agency homepage with chromatic-aberration glass rendering and minimal nav
-- **Ueno** — Single-typeface agency site at 400 weight, cinematic dark canvas, and restraint as a design philosophy
-- **Locomotive** — Dark creative agency with oversized display headlines, no filled CTAs, and an outlined contact button as the only bordered element
-
-## Quick Start
-
-### CSS Custom Properties
-
-```css
-:root {
-  /* Colors */
-  --color-bone-white: #fffdf9;
-  --color-obsidian: #101010;
-  --color-graphite-veil: #495764;
-  --color-ash-border: #403f3f;
-  --color-fog-blue: #6f879c;
-  --color-pure-black: #000000;
-  --color-prism-red: #ff2a2a;
-  --color-prism-cyan: #2a7fff;
-  --color-prism-lime: #2aff2a;
-
-  /* Typography — Font Families */
-  --font-neue-montreal: 'Neue Montreal', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-
-  /* Typography — Scale */
-  --text-caption: 15px;
-  --leading-caption: 1.2;
-  --tracking-caption: 0.15px;
-  --text-body-sm: 18px;
-  --leading-body-sm: 1.5;
-  --text-body: 20px;
-  --leading-body: 1.2;
-  --tracking-body: -0.2px;
-  --text-body-lg: 22px;
-  --leading-body-lg: 1.2;
-  --tracking-body-lg: -0.22px;
-  --text-heading-sm: 33px;
-  --leading-heading-sm: 1.2;
-  --tracking-heading-sm: -0.33px;
-  --text-heading: 36px;
-  --leading-heading: 1.5;
-  --text-heading-lg: 56px;
-  --leading-heading-lg: 1.13;
-  --tracking-heading-lg: -0.56px;
-  --text-display-sm: 105px;
-  --leading-display-sm: 1.01;
-  --tracking-display-sm: -2.1px;
-  --text-display: 136px;
-  --leading-display: 1;
-  --tracking-display: -2.72px;
-
-  /* Typography — Weights */
-  --font-weight-regular: 400;
-  --font-weight-bold: 700;
-
-  /* Spacing */
-  --spacing-unit: 4px;
-  --spacing-16: 16px;
-  --spacing-20: 20px;
-  --spacing-40: 40px;
-  --spacing-56: 56px;
-  --spacing-60: 60px;
-  --spacing-64: 64px;
-  --spacing-72: 72px;
-  --spacing-108: 108px;
-
-  /* Layout */
-  --page-max-width: 1440px;
-  --section-gap: 108px;
-  --card-padding: 20px;
-  --element-gap: 7px;
-
-  /* Border Radius */
-  --radius-md: 5px;
-  --radius-xl: 15px;
-  --radius-full: 9999px;
-
-  /* Named Radii */
-  --radius-nav: 5px;
-  --radius-tags: 9999px;
-  --radius-cards: 15px;
-  --radius-buttons: 0px;
-
-  /* Surfaces */
-  --surface-obsidian-canvas: #101010;
-  --surface-graphite-veil: #495764;
-  --surface-bone-card: #fffdf9;
-}
-```
-
-### Tailwind v4
-
-```css
-@theme {
-  /* Colors */
-  --color-bone-white: #fffdf9;
-  --color-obsidian: #101010;
-  --color-graphite-veil: #495764;
-  --color-ash-border: #403f3f;
-  --color-fog-blue: #6f879c;
-  --color-pure-black: #000000;
-  --color-prism-red: #ff2a2a;
-  --color-prism-cyan: #2a7fff;
-  --color-prism-lime: #2aff2a;
-
-  /* Typography */
-  --font-neue-montreal: 'Neue Montreal', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-
-  /* Typography — Scale */
-  --text-caption: 15px;
-  --leading-caption: 1.2;
-  --tracking-caption: 0.15px;
-  --text-body-sm: 18px;
-  --leading-body-sm: 1.5;
-  --text-body: 20px;
-  --leading-body: 1.2;
-  --tracking-body: -0.2px;
-  --text-body-lg: 22px;
-  --leading-body-lg: 1.2;
-  --tracking-body-lg: -0.22px;
-  --text-heading-sm: 33px;
-  --leading-heading-sm: 1.2;
-  --tracking-heading-sm: -0.33px;
-  --text-heading: 36px;
-  --leading-heading: 1.5;
-  --text-heading-lg: 56px;
-  --leading-heading-lg: 1.13;
-  --tracking-heading-lg: -0.56px;
-  --text-display-sm: 105px;
-  --leading-display-sm: 1.01;
-  --tracking-display-sm: -2.1px;
-  --text-display: 136px;
-  --leading-display: 1;
-  --tracking-display: -2.72px;
-
-  /* Spacing */
-  --spacing-16: 16px;
-  --spacing-20: 20px;
-  --spacing-40: 40px;
-  --spacing-56: 56px;
-  --spacing-60: 60px;
-  --spacing-64: 64px;
-  --spacing-72: 72px;
-  --spacing-108: 108px;
-
-  /* Border Radius */
-  --radius-md: 5px;
-  --radius-xl: 15px;
-  --radius-full: 9999px;
-}
-```
-
-## Implementación en la vitrina de David Agudelo
-
-Estilo aplicado a la landing (React + Vite + Tailwind v4). Tres voces tipográficas,
-**self-hosted** en `src/assets/fonts/` (sin CDN externo, funciona offline):
-`--font-suisseintlcond` = **Anton** (display condensada mayúscula — sustitución
-estructural del doc), `--font-suisseintl` = **Inter** variable 100–900 (body,
-nav, subheads — cubre el peso 450 intermedio) y `--font-suisseintlmono` =
-**JetBrains Mono** (labels, tags, meta técnica). Base de espaciado: **8px**
-(`--spacing: 8px` — todas las utilidades de Tailwind escalan al doble).
-
-### Tokens (src/index.css)
-
-| Token | Valor | Uso |
-|-------|-------|-----|
-| `--bone-white` | `#fffdf9` | Todo texto e UI sobre el lienzo oscuro |
-| `--obsidian` | `#101010` | Canvas de página |
-| `--graphite-veil` | `#495764` | Bandas de contenido (Level 1) |
-| `--ash-border` | `#403f3f` | Hairlines de 1px (filas, footer) |
-| `--fog-blue` | `#6f879c` | Metadatos y labels de ghost |
-| `--pure-black` | `#000000` | Cores de las figuras del prisma |
-| `--prism-red/cyan/lime` | `#ff2a2a` `#2a7fff` `#2aff2a` | Solo dentro del artefacto prisma, nunca en UI |
+| Combinación | Ratio | ¿Sirve para texto? |
+|---|---|---|
+| ink sobre paper | 14.6:1 | Sí |
+| ink sobre note | 11.4:1 | Sí |
+| ink sobre kraft | 5.8:1 | Sí |
+| paper sobre wall | 13.9:1 | Sí |
+| thread sobre paper | 4.8:1 | Sí |
+| thread sobre wall | 2.9:1 | **No.** Solo para el hilo y objetos decorativos |
+| thread sobre kraft | 1.9:1 | **Nunca** texto rojo sobre kraft |
 
 ### Tipografía
 
-- **Anton** (SuisseIntlCond) en `.display-xl` = 130px (hero) y `.display` = 80px (títulos de sección), lh 0.9, tracking -0.03em, **uppercase**; también en `.heading-lg` = 48px (montos/precios).
-- **Inter** (SuisseIntl) variable: 400 por defecto; **450** en `.heading` = 40px uppercase (subheads secundarios) y en los h3 de sección de 28px; `.lead` = 18–20px lh 1.2; body 16px lh 1.25.
-- **JetBrains Mono** (SuisseIntlMono) en `.eyebrow` = 12px uppercase (labels de sección), lh 1.6, tracking -0.03em.
-- Tracking negativo activo en toda la escala (-0.03em a -0.011em) según la tabla del doc.
+Todas son de Google Fonts, autoalojadas en `woff2` como las actuales.
+
+| Fuente | Rol | Regla |
+|---|---|---|
+| **Archivo** (variable: ancho y peso) | Títulos (ancho 62 a 75, peso 800) y texto (ancho 100, peso 400) | La voz principal del sitio |
+| **Courier Prime** | Informes mecanografiados dentro de expedientes | Párrafos cortos, máximo 60 caracteres por línea |
+| **Caveat** | Anotaciones a mano del investigador | Máximo 8 palabras. Nunca información esencial |
+
+Escala: 14, 16, 20, 25, 31, 49 y `clamp(56px, 11vw, 144px)` para el nombre. Texto de lectura mínimo de 16px con interlineado 1.55. Sin etiquetas en mayúsculas espaciadas.
+
+### Materiales, luz y profundidad
+
+- **Una sola fuente de luz**, arriba a la izquierda. Todas las sombras caen abajo a la derecha.
+- Sombra de papel apoyado: `0 2px 3px rgb(0 0 0 / .35)`.
+- Sombra de papel levantado (hover o arrastre): `0 18px 30px rgb(0 0 0 / .45)`.
+- Rotación de fichas entre -3° y 3°. Los bloques de lectura, máximo 1°.
+- Bordes rectos o rasgados. `border-radius` máximo 2px.
+- Texturas (corcho, papel, ruido) como mosaicos WebP de menos de 60 KB cada una.
+- Las capturas de proyectos se ven a color y nítidas. El envejecido va en el marco, no en la imagen.
 
 ### Componentes
 
-- **Header**: wordmark "David Agudelo" + 4 ghost links uppercase (14px) + selector ES/EN + botón outlined Contact (1px `#fffdf9`, radio 5px, padding 9px 15px, uppercase 14px). Fondo obsidiana sólido, sin bordes; hairline de progreso de scroll de 1px.
-- **Hero**: prisma (16 figuras geométricas básicas de vidrio `#000` — círculos, cuadrados, triángulos, rombos, hexágonos y anillos de distintos tamaños llenando la pantalla — con edges RGB-split y highlight `#fffdf9`, shimmer 6.65s) tras el headline condensado de 130px uppercase que lo cruza; lead de 18–20px a 440px alineado a la izquierda; fila de stats con hairline; pill tags de sectores (9999px).
-- **Filas de contenido**: servicios, proceso y precios en columnas únicas máx. 440–800px, separadas por hairlines 1px `#403f3f`; títulos de sección 80px uppercase condensados; subheads 28px/450 que en hover viran a `#6f879c`.
-- **Precios**: sin tarjetas ni tabla — filas con hairline (nombre 28px, monto 48px, features 16px, botón outlined).
-- **Demo**: video en contenedor radio 15px (único radio-xl junto al prisma) con borde `#403f3f`.
-- **Sobre mí**: retrato circular en escala de grises (excepción pragmática al "no photography"; el monocromo preserva el sistema).
-- **Footer**: hairline `#403f3f` 1px a 15px del contenido, dos columnas de metadatos 14–17px.
-- **Radios**: botones 5px, tarjetas 15px, tags 9999px, todo lo demás 0.
-- **Motion**: duración 0.5s y curva `cubic-bezier(0.52, 0.01, 0, 1)` en hover; reveals 0.7s; shimmer del prisma 6.65s; `prefers-reduced-motion` respetado.
+| Componente | Descripción |
+|---|---|
+| **Foto instantánea** | Marco `paper` con borde inferior ancho y pie a mano. Para tu retrato y las capturas |
+| **Ficha** | Tarjeta de papel con un solo dato y una chinche |
+| **Expediente** | Carpeta `kraft` que se abre en un panel con el caso completo |
+| **Nota adhesiva** | `note`, para aprendizajes y detalles personales |
+| **Chinche** | Círculo de 14px con brillo y sombra. Es el punto de anclaje del hilo |
+| **Hilo** | Trazo SVG de 2px en `thread` con sombra desplazada 3px |
+| **Sello** | Texto en borde doble, rotado -8°. Solo para estados reales: "En producción", "Código abierto" |
+| **Cinta** | Tira translúcida que sujeta fotos |
+| **Botón principal** | Fondo `thread`, texto `paper`, área mínima de 44px |
+| **Navegación** | Pestañas de carpeta fijas arriba. En móvil, barra inferior |
 
-### Reglas respetadas
+---
 
-Sin botones rellenos ni gradientes; sin box-shadows fuera del artefacto prisma; sin pesos 600–800; sin colores saturados fuera del prisma; sin texturas; i18n ES/EN con el mismo sistema.
+## 3. Estructura y contenido
 
-### Excepción: vista "Desktop Portfolio"
+El tablero es **un scroll vertical**, no un lienzo libre donde la gente se pierda.
 
-La sección Sobre mí abre un overlay a pantalla completa (botón "Ver portafolio interactivo") que recrea un escritorio retro Windows como portafolio interactivo del CV: fondo de fotos animado (secuencia `cat_bg/`), ventana Explorer con carpetas/notas y taskbar estilo Windows (Inicio, apps, tech stack, reloj y notificaciones de precios). Es la única zona full-color del sitio; el resto de la vitrina conserva este sistema. **No aplica el sistema tipográfico ni el spacing 8px del landing**: conserva su base original (Inter 400/700, grid 4px, lh 1.5) vía la clase `.desktop-base` (`--spacing: 4px`; las utilidades de espaciado resuelven con `var(--spacing)`, definido en `:root` en 8px para el landing). Ver `DESIGN_DESKTOP.md`.
+```
+Escritorio
+┌──────────────────────────────────────────────────────┐
+│ [Perfil] [Experiencia] [Pruebas] [Contacto]   ES|EN  │
+│                                          💡          │
+│  DAVID AGUDELO            ┌───────────┐              │
+│  Desarrollador full       │   foto    │──● PHP       │
+│  stack, backend primero   │  retrato  │──● Laravel   │
+│  [Seguir el hilo]         └───────────┘──● Medellín  │
+│  [Resumen en 30 segundos]       │                    │
+└─────────────────────────────────┼────────────────────┘
+                                  ▼ el hilo continúa
+
+Móvil: el hilo baja por el margen izquierdo
+┌──────────────┐
+│ │ DAVID      │
+│ │ AGUDELO    │
+│ ●─[ foto ]   │
+│ │ PHP ...    │
+│ ●─[ botón ]  │
+└──────────────┘
+```
+
+### Escena 0. Se abre el caso (hero)
+
+- **Título:** David Agudelo
+- **Subtítulo:** Desarrollador full stack con foco en backend. Construyo APIs y aplicaciones web con PHP y Laravel, y las conecto con Vue y React.
+- **Botones:** "Seguir el hilo" y "Ver resumen en 30 segundos"
+- **Fichas ancladas:** PHP y Laravel · Más de 5 años · Medellín
+- **Anotación:** "persona de interés"
+
+### Escena 1. El perfil
+
+Expediente con tu retrato y un informe corto:
+
+> Me interesa más resolver correctamente un problema que solo implementar una funcionalidad. Diseño APIs, modelo datos y construyo la lógica de negocio pensando en que otro pueda mantenerla.
+
+### Escena 2. El historial
+
+- **Movilbox**, desarrollador full stack, más de 5 años. PHP/Laravel, React, SQL y TypeScript.
+- **Prueba destacada:** "Durante dos semanas llevé a producción un promedio de 2,5 incidencias al día, cada una validada y certificada antes del despliegue, sin descuidar mi sprint."
+- Añade 2 o 3 logros más con la forma *problema, lo que hiciste, resultado*. No publiques datos internos de la empresa.
+
+### Escena 3. Las pruebas (proyectos)
+
+Cada expediente responde: **qué problema había, qué construiste, qué decisión técnica tomaste y dónde se comprueba.**
+
+| Orden | Proyecto | Lo que demuestra | Evidencia |
+|---|---|---|---|
+| 1 | **Multi-Tenancy Bot** | Agentes de WhatsApp aislados por cliente, con respuestas basadas en documentos. Python, FastAPI, ChromaDB, Redis, firma HMAC | Repositorio |
+| 2 | **SystemForms** | Encuestas anónimas. Laravel, Vue, SQLite en modo WAL, permisos, anti-bots, exportación CSV segura | Repositorio |
+| 3 | **bot_learning** | Bot de Telegram que transcribe apuntes y programa repasos. Python, Gemini, Supabase | Repositorio |
+| 4 | **ByExlot** | Comercio electrónico en línea. *Confirmar tu rol y qué construiste* | byexlot.com |
+| 5 | **RolHelperX** | Trabajo anterior en Laravel | Ficha pequeña de "archivo" |
+
+En el texto del bot, cambia "cero alucinaciones" por **"respuestas con fuentes trazables y respaldo cuando no hay información"**. Es más creíble ante un líder técnico.
+
+### Escena 4. El modus operandi
+
+Una ficha recorre cuatro estados: **Reportada → Validada → Certificada → En producción**. Debajo de cada estado, una frase sobre lo que haces ahí. Es la escena que convierte tu cifra en una forma de trabajar.
+
+### Escena 5. Las herramientas
+
+Agrupadas por uso, sin barras de porcentaje:
+
+- **Construyo con:** PHP, Laravel, Eloquent, APIs REST, MySQL, SQLite
+- **Conecto con:** Vue, React, TypeScript, Tailwind CSS
+- **Verifico con:** PHPUnit, Pest, Postman, Insomnia
+- **Trabajo con:** Git, Docker, Jira
+- **También he usado:** Python, Node.js, Cloudflare, Supabase
+
+### Escena 6. Líneas de investigación abiertas
+
+Notas adhesivas:
+
+- Ingeniería de Software y Datos, IU Digital (inicia en 2027)
+- Arquitectura y diseño de aplicaciones
+- Optimización de consultas, testing y colas
+- Ciencia de datos y machine learning
+
+En formación: Tecnólogo en Análisis y Desarrollo de Sistemas de Información, SENA (2018 a 2020).
+
+### Escena 7. Cerrar el caso (contacto)
+
+- **Título:** ¿Cerramos el caso?
+- **Texto:** Si tienes una vacante o un proyecto, escríbeme.
+- **Botones:** WhatsApp, correo, "Descargar CV", LinkedIn y GitHub
+- Enlace discreto a la política de privacidad
+
+### Objeto escondido: el equipo incautado
+
+Un portátil sobre la mesa abre `/portafolio`, tu escritorio interactivo actual. Así conservas ese trabajo como recompensa para quien explora. Sigue usando `DESIGN_DESKTOP.md`.
+
+### Qué agregar, cambiar y quitar
+
+| Acción | Elemento | Motivo |
+|---|---|---|
+| Agregar | CV en PDF | Es lo que un reclutador quiere llevarse |
+| Agregar | Resumen en 30 segundos (una vista plana) | Para quien no quiere jugar |
+| Agregar | Caso por proyecto (problema, decisión, evidencia) | Muestra criterio y no solo tecnologías |
+| Cambiar | "PHP (Laravel) y JavaScript (React)" | Tu GitHub destaca Vue. Menciona ambos con PHP al frente |
+| Cambiar | Descripción del proyecto `system` | El repositorio hoy describe una plataforma de encuestas, no un registro de propietarios |
+| Cambiar | "IU Digital (en curso, inicio 2027)" | Se contradice. Usa "inicia en 2027" |
+| Cambiar | Título SEO "Desarrollo de Software a la Medida" | Debe coincidir con tu perfil: "David Agudelo, desarrollador backend y full stack en Medellín" |
+| Cambiar | Capturas de la galería | La de davidagudelo.com muestra una versión anterior con precios |
+| Quitar | "12 repos públicos" | La cantidad no demuestra calidad |
+| Quitar | Demo en `/users` | La captura muestra nombres y apartamentos. Si son reales, retírala y protege la ruta |
+| Quitar | StorageK (mencionado en notificaciones) | Proyecto de 2020 que le resta fuerza a los recientes |
+| Quitar | Chat simulado | Una conversación inventada contradice el principio de evidencia |
+| Mantener | Bilingüe ES/EN y `/privacidad` | La política respalda tu uso de la API de WhatsApp |
+
+---
+
+## 4. Animaciones
+
+### Reglas
+
+- Cada animación **explica algo sobre ti** o responde a una acción. Si no, se elimina.
+- Sin secuestrar el scroll. Solo se fija (`pin`) la escena A07.
+- Animar solo `transform`, `opacity` y el trazo SVG. La única excepción es el revelado A04.
+- Nada esencial depende de una animación para existir.
+
+### Inventario
+
+| ID | Animación | Se activa | Qué dice de ti | Duración y curva | Con movimiento reducido |
+|---|---|---|---|---|---|
+| A01 | **Se enciende la lámpara**: la luz parpadea una vez y revela el tablero | Primera visita de la sesión | Abre el caso | 1.2 s, `power2.out`. Cualquier clic o scroll la salta | Luz encendida |
+| A02 | **Se arma el tablero**: las fichas caen y la chinche las fija | Tras A01 | Tus datos clave, uno por uno | 0.45 s por ficha, desfase 0.08 s, `back.out(1.4)` | Aparecen fijas |
+| A03 | **Hilo conductor** (firma del sitio): se dibuja entre chinches | Scroll (`scrub: 0.6`) | Sigues una traza de principio a fin | Lineal, atada al scroll | Hilo ya dibujado |
+| A04 | **Revelado de la foto**: de silueta a color, como una instantánea | La foto de la escena 1 entra en pantalla | Se descubre quién es | 1.4 s, `power1.inOut`, una vez | Foto visible |
+| A05 | **Acercar la evidencia**: la carpeta viaja al centro y se abre | Clic o Enter | Detalle cuando lo piden | GSAP Flip, 0.5 s, `power3.inOut`. Cierra en 0.35 s | Fundido de 0.15 s |
+| A06 | **Mover papeles**: arrastrar fichas y el hilo las sigue | Arrastre, solo con ratón | Invita a explorar | Sigue el puntero. Inercia de 0.4 s | Desactivado |
+| A07 | **Un despliegue, varios clientes**: un mensaje entra, pasa la verificación de firma y se enruta a uno de tres agentes, cada uno con sus documentos | Scroll en el caso del bot, y botón "Enviar otro mensaje" | Entiendes arquitectura multi-tenant | 3 pasos de 0.6 s, `power2.inOut` | Diagrama estático numerado |
+| A08 | **Del reporte a producción**: la ficha cruza los estados y recibe un sello en cada uno | Escena 4 en pantalla, repetible con clic | Validas antes de desplegar | 0.5 s por estado, sello de 0.18 s, `power4.in` | Cuatro sellos visibles |
+| A09 | **Probar el anti-bot**: un envío normal pasa y uno instantáneo se rechaza | Dos botones en SystemForms | Piensas en seguridad | 0.8 s | Muestra el resultado en texto |
+| A10 | **Caso cerrado**: sello sobre la carpeta final | Clic en un botón de contacto | Confirma la acción | 0.2 s, sacudida de 2px | Sello sin sacudida |
+
+Las demos A07 y A09 son ilustraciones en el navegador. Deben decirlo ("simulación") y no enviar datos a ningún servidor.
+
+Para hover y foco: la ficha sube 4px y cambia a sombra levantada en 0.15 s. Sin más efectos.
+
+### Implementación del hilo
+
+```tsx
+import gsap from "gsap"
+import { useGSAP } from "@gsap/react"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
+import { DrawSVGPlugin } from "gsap/DrawSVGPlugin"
+
+gsap.registerPlugin(useGSAP, ScrollTrigger, DrawSVGPlugin)
+
+// dentro del componente Board
+useGSAP(() => {
+  const mm = gsap.matchMedia()
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.utils.toArray<SVGPathElement>(".thread").forEach((path) => {
+      gsap.from(path, {
+        drawSVG: "0%",
+        ease: "none",
+        scrollTrigger: {
+          trigger: path.closest("section"),
+          start: "top 70%",
+          end: "bottom 60%",
+          scrub: 0.6,
+        },
+      })
+    })
+  })
+}, { scope: boardRef })
+```
+
+Calcula los puntos del trazo a partir de la posición real de las chinches y recalcula con `ResizeObserver`.
+
+---
+
+## 5. Técnica y calidad
+
+**Stack:** conserva React, TypeScript, Vite y Tailwind v4. Agrega `gsap` y `@gsap/react` (gratuito, también para uso comercial). No necesitas Three.js: DOM y SVG bastan para este efecto.
+
+### Tokens
+
+```css
+:root {
+  --wall: #1b1c1a;
+  --kraft: #b28b62;
+  --paper: #ece7da;
+  --ink: #181613;
+  --thread: #c41e2e;
+  --note: #ebcb58;
+  --blue: #24427a;
+  --font-display: "Archivo", "Arial Narrow", sans-serif;
+  --font-report: "Courier Prime", "Courier New", monospace;
+  --font-hand: "Caveat", cursive;
+  --shadow-rest: 0 2px 3px rgb(0 0 0 / .35);
+  --shadow-lift: 0 18px 30px rgb(0 0 0 / .45);
+}
+```
+
+### Criterios de aceptación
+
+- [ ] Nombre, rol y contacto visibles en menos de 5 segundos sin hacer scroll
+- [ ] LCP menor de 2.5 s en móvil de gama media, CLS menor de 0.1
+- [ ] JavaScript inicial menor de 200 KB comprimido. Demos cargadas bajo demanda
+- [ ] Todo se usa con teclado, con foco visible. El panel de evidencia atrapa el foco y cierra con Esc
+- [ ] Hilos y texturas con `aria-hidden="true"`. Orden de lectura igual al de las escenas
+- [ ] `prefers-reduced-motion` respetado en todas las animaciones
+- [ ] Desde 360px de ancho sin scroll horizontal
+- [ ] HTML prerenderizado, para que buscadores y lectores sin JavaScript vean el contenido
+
+### Qué no hacer
+
+- Llenar la pared de objetos (cuerdas, manchas, clips) que no aportan información
+- Texto largo en letra manuscrita o sobre texturas
+- Pantalla de carga falsa o sonido automático
+- Cursor personalizado que reemplace al del sistema
+- Copiar la composición de las referencias. Sirven para el ambiente, no como plantilla
+
+---
+
+## 6. Orden de construcción
+
+1. **Contenido y vista plana** (el resumen en 30 segundos). Ya es un sitio publicable.
+2. **Tablero estático:** colores, tipografías, componentes y versión móvil.
+3. **Hilo (A03) y expedientes (A05).**
+4. **Demos (A07, A08, A09).**
+5. **Detalles (A01, A02, A04, A06, A10)** y medición de rendimiento.
+
+## 7. Datos por confirmar
+
+- [ ] Fechas y cargo exacto en Movilbox, y si sigues allí
+- [ ] Tu rol en ByExlot
+- [ ] Si estás buscando empleo, proyectos o ambos
+- [ ] Nivel de inglés y modalidad que buscas (remoto, híbrido o presencial)
+- [ ] CV actualizado en PDF

@@ -1,65 +1,4 @@
 {
-  "header": {
-    "cta": "Portafolio interactivo"
-  },
-  "nav": {
-    "label": "Secciones",
-    "about": "Sobre mí",
-    "projects": "Proyectos",
-    "contact": "Contacto"
-  },
-  "hero": {
-    "label": "David Agudelo · Medellín, Colombia",
-    "title": "Full Stack",
-    "subtitle": "Developer",
-    "subtitleLabel": "Construyo aplicaciones web y APIs con PHP (Laravel) y JavaScript (React). Más de 5 años llevando ideas desde el diseño hasta producción.",
-    "ctaPrimary": "Portafolio interactivo",
-    "ctaSecondary": "Ver proyectos",
-    "statsLabel": "De un vistazo",
-    "stats": [
-      { "value": "5+", "label": "Años full stack" },
-      { "value": "12", "label": "Repos públicos" },
-      { "value": "Laravel", "label": "React · SQL · TS" },
-      { "value": "Medellín", "label": "Colombia" }
-    ],
-    "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "REST APIs", "Vue", "Git"]
-  },
-  "about": {
-    "label": "Sobre mí",
-    "title": "David, desarrollador full stack",
-    "caption": "Full Stack Developer · Laravel & React",
-    "p1": "Más de 5 años como desarrollador full stack en Movilbox (PHP/Laravel, React, SQL, TypeScript), construyendo plataformas web y sistemas escalables. En dos semanas desplegué un promedio de 2,5 incidencias diarias a producción, todas validadas y certificadas antes del despliegue, sin descuidar el desarrollo de mi sprint.",
-    "p2": "Me enfoco en código limpio, arquitecturas backend sólidas y APIs bien diseñadas. Aprendo rápido y me gusta resolver problemas reales con tecnología.",
-    "highlights": [
-      "5+ años como desarrollador full stack (PHP/Laravel, React, SQL, TypeScript)",
-      "Ingeniería de Software y Datos — IU Digital (en curso, inicio 2027)",
-      "Tecnólogo ADSI — SENA",
-      "12 repositorios públicos en GitHub con trabajo real"
-    ],
-    "ctaLInkedIn": "Ver mi LinkedIn"
-  },
-  "projects": {
-    "label": "Proyectos",
-    "title": "Lo que he construido",
-    "subtitle": "Una selección de proyectos personales, de práctica y comerciales.",
-    "viewCode": "Ver código",
-    "visit": "Ver demo",
-    "viewProject": "Ver proyecto"
-  },
-  "contact": {
-    "label": "Contacto",
-    "title": "Hablemos",
-    "subtitle": "¿Una oportunidad, una colaboración o simplemente quieres conversar sobre tecnología? Escríbeme.",
-    "cta": "Escríbeme por WhatsApp",
-    "linkedin": "LinkedIn",
-    "github": "GitHub",
-    "small": "David Agudelo · Medellín, Colombia · Full Stack Developer"
-  },
-  "footer": {
-    "rights": "© 2026 David Agudelo Valencia · Hecho con pasión desde Medellín",
-    "stack": "Laravel · React · TypeScript · SQL",
-    "privacy": "Política de Privacidad"
-  },
   "privacy": {
     "title": "Política de Privacidad y Tratamiento de Datos",
     "subtitle": "Cumplimiento legal para WhatsApp Business API y Protección de Datos Personales (Ley 1581 de 2012 / Meta Platforms).",
@@ -234,7 +173,14 @@
     "taskbar": {
       "start": "Inicio",
       "shutdown": "Apagar",
-      "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "Git"]
+      "tech": [
+        "Laravel",
+        "React",
+        "TypeScript",
+        "SQL",
+        "Tailwind",
+        "Git"
+      ]
     },
     "profile": {
       "title": "FULL-STACK DEVELOPER",
@@ -351,5 +297,330 @@
         }
       ]
     }
+  },
+  "case": {
+    "meta": {
+      "openFile": "Expediente N.º 001",
+      "simulation": "Simulación"
+    },
+    "nav": {
+      "label": "Secciones del caso",
+      "profile": "Perfil",
+      "experience": "Experiencia",
+      "evidence": "Pruebas",
+      "contact": "Contacto",
+      "skip": "Saltar al contenido"
+    },
+    "hero": {
+      "eyebrow": "Tablero de investigación · Medellín, Colombia",
+      "name": "David Agudelo",
+      "role": "Desarrollador full stack con foco en backend. Construyo APIs y aplicaciones web con PHP y Laravel, y las conecto con Vue y React.",
+      "ctaThread": "Seguir el hilo",
+      "ctaSummary": "Ver resumen en 30 segundos",
+      "annotation": "persona de interés",
+      "chips": [
+        {
+          "value": "PHP · Laravel",
+          "label": "Backend y APIs"
+        },
+        {
+          "value": "5 años",
+          "label": "Experiencia continua"
+        },
+        {
+          "value": "Medellín",
+          "label": "Colombia"
+        }
+      ],
+      "photoCaption": "David Agudelo Valencia",
+      "photoAlt": "Retrato de David Agudelo Valencia",
+      "threadAria": "Hilo rojo que conecta las pruebas del caso"
+    },
+    "profile": {
+      "eyebrow": "Escena 01",
+      "title": "El perfil",
+      "folder": "Expediente 001 — Perfil",
+      "reportLabel": "Informe del investigador",
+      "report": "Me interesa más resolver correctamente un problema que solo implementar una funcionalidad. Diseño APIs, modelo datos y construyo la lógica de negocio pensando en que otro pueda mantenerla.",
+      "note": "backend primero",
+      "note2": "código que otro pueda mantener",
+      "factsTitle": "Datos del expediente",
+      "facts": [
+        {
+          "label": "Ubicación",
+          "value": "Medellín, Colombia"
+        },
+        {
+          "label": "Rol",
+          "value": "Desarrollador full stack · backend primero"
+        },
+        {
+          "label": "Experiencia",
+          "value": "5 años · mayo 2021 — mayo 2026"
+        },
+        {
+          "label": "Formación",
+          "value": "Tecnólogo ADSI (SENA) · Ingeniería de Software y Datos (inicia 2027)"
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "Escena 02",
+      "title": "El historial",
+      "company": "Movilbox S.A.S.",
+      "location": "Medellín, Colombia",
+      "period": "Mayo 2021 — Mayo 2026",
+      "summary": "Cinco años como desarrollador full stack y backend en plataformas corporativas de alto volumen: PHP y Laravel, React, SQL y TypeScript.",
+      "rolesLabel": "Cargos",
+      "roles": [
+        {
+          "role": "Programador Full Stack",
+          "period": "Mayo 2025 — Mayo 2026",
+          "detail": "Lideré la migración de módulos del monolito a servicios independientes e integré herramientas de IA y Prompt Engineering al flujo de desarrollo."
+        },
+        {
+          "role": "Desarrollador Backend",
+          "period": "Mayo 2022 — Mayo 2025",
+          "detail": "Optimicé consultas SQL complejas en bases de datos de alta concurrencia y refactoricé módulos críticos aplicando SOLID y patrones de diseño."
+        },
+        {
+          "role": "Desarrollador Full Stack",
+          "period": "Mayo 2021 — Mayo 2022",
+          "detail": "Desarrollo integral de aplicaciones corporativas en células ágiles Scrum, entregando funcionalidades de alto impacto a producción."
+        }
+      ],
+      "proofLabel": "Prueba destacada",
+      "proof": "En una etapa clave resolví y desplegué un promedio de 2,5 incidencias diarias a producción durante dos semanas, todas validadas y certificadas antes del despliegue, sin descuidar el desarrollo de mi sprint.",
+      "achievementsLabel": "Logros",
+      "problem": "Problema",
+      "action": "Lo que hice",
+      "result": "Resultado",
+      "achievements": [
+        {
+          "problem": "Módulos acoplados dentro de un monolito.",
+          "action": "Lideré su migración a servicios independientes.",
+          "result": "Mayor desacoplamiento y rendimiento del sistema."
+        },
+        {
+          "problem": "Consultas complejas sobre bases de datos de alta concurrencia.",
+          "action": "Optimicé las consultas SQL.",
+          "result": "Reducción de los tiempos de respuesta del servidor."
+        },
+        {
+          "problem": "Módulos críticos difíciles de mantener.",
+          "action": "Refactoricé aplicando SOLID y patrones de diseño.",
+          "result": "Código más mantenible."
+        }
+      ]
+    },
+    "evidence": {
+      "eyebrow": "Escena 03",
+      "title": "Las pruebas",
+      "intro": "Cada expediente responde qué problema había, qué construí, qué decisión técnica tomé y dónde se puede comprobar.",
+      "openCase": "Abrir expediente",
+      "code": "Ver código",
+      "visit": "Ver proyecto",
+      "close": "Cerrar",
+      "problem": "El problema",
+      "built": "Qué construí",
+      "decision": "Decisión técnica",
+      "stack": "Stack",
+      "evidence": "Evidencia",
+      "stampOpen": "Código abierto",
+      "stampLive": "En producción",
+      "openAria": "Abrir expediente de {{name}}",
+      "botDemo": {
+        "label": "Expediente 01 · Multi-Tenancy Bot",
+        "title": "Un despliegue, varios clientes",
+        "caption": "Un mensaje entra, pasa la verificación de firma y se enruta a uno de tres agentes, cada uno con sus documentos.",
+        "simulation": "Simulación: no se envía ningún dato.",
+        "message": "Hola, necesito información sobre un plan.",
+        "steps": [
+          "Mensaje entrante por WhatsApp",
+          "Firma HMAC verificada",
+          "Enrutado por número a su agente"
+        ],
+        "agents": [
+          {
+            "name": "Agente A",
+            "doc": "Base A · PDF"
+          },
+          {
+            "name": "Agente B",
+            "doc": "Base B · PDF"
+          },
+          {
+            "name": "Agente C",
+            "doc": "Base C · PDF"
+          }
+        ],
+        "reply": "Respuesta con fuentes trazables",
+        "replay": "Enviar otro mensaje"
+      },
+      "antiBot": {
+        "title": "Probar el anti-bot",
+        "caption": "Un envío normal pasa; uno instantáneo se rechaza. Simulación local, sin servidor.",
+        "normal": "Enviar respuesta normal",
+        "instant": "Enviar en 0,2 s",
+        "pass": "Aceptada. Pasó el tiempo mínimo firmado, el honeypot está vacío y el límite por IP está dentro del rango.",
+        "fail": "Rechazada. El envío en 0,2 s no cumple el tiempo mínimo firmado: es un bot.",
+        "reset": "Probar de nuevo"
+      },
+      "fileTab": "Expediente {{index}}"
+    },
+    "method": {
+      "eyebrow": "Escena 04",
+      "title": "El modus operandi",
+      "intro": "Una incidencia recorre cuatro estados. Así se convierte una cifra en una forma de trabajar.",
+      "steps": [
+        {
+          "title": "Reportada",
+          "text": "Llega el síntoma. Primero entiendo el alcance y el contexto antes de tocar código."
+        },
+        {
+          "title": "Validada",
+          "text": "Reproduzco el caso, aíslo la causa y confirmo que la corrección ataca el problema correcto."
+        },
+        {
+          "title": "Certificada",
+          "text": "Pruebo la solución y sus efectos colaterales; nada sale sin pasar las pruebas."
+        },
+        {
+          "title": "En producción",
+          "text": "Se despliega validado y certificado, con el sprint en marcha."
+        }
+      ],
+      "token": "Incidencia",
+      "replay": "Ver de nuevo",
+      "note": "2,5 incidencias diarias · 2 semanas"
+    },
+    "tools": {
+      "eyebrow": "Escena 05",
+      "title": "Las herramientas",
+      "groups": [
+        {
+          "label": "Construyo con",
+          "items": [
+            "PHP",
+            "Laravel",
+            "Eloquent",
+            "APIs REST",
+            "MySQL",
+            "SQLite",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "label": "Conecto con",
+          "items": [
+            "Vue",
+            "React",
+            "TypeScript",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "label": "Verifico con",
+          "items": [
+            "PHPUnit",
+            "Pest",
+            "Postman",
+            "Insomnia"
+          ]
+        },
+        {
+          "label": "Trabajo con",
+          "items": [
+            "Git",
+            "Docker",
+            "Jira"
+          ]
+        },
+        {
+          "label": "También he usado",
+          "items": [
+            "Python",
+            "Node.js",
+            "Cloudflare",
+            "Supabase",
+            "Lumen"
+          ]
+        }
+      ]
+    },
+    "openLines": {
+      "eyebrow": "Escena 06",
+      "title": "Líneas de investigación abiertas",
+      "notes": [
+        "Arquitectura y diseño de aplicaciones",
+        "Optimización de consultas, testing y colas",
+        "Ciencia de datos y machine learning"
+      ],
+      "trainingLabel": "En formación",
+      "training": [
+        {
+          "title": "Tecnólogo en Análisis y Desarrollo de Sistemas de Información (ADSI)",
+          "school": "SENA",
+          "period": "2018 — 2020"
+        },
+        {
+          "title": "Técnico en Desarrollo de Software",
+          "school": "Politécnico Colombiano Jaime Isaza Cadavid",
+          "period": ""
+        },
+        {
+          "title": "Ingeniería de Software y Datos",
+          "school": "IU Digital",
+          "period": "inicia en 2027"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Escena 07",
+      "title": "¿Cerramos el caso?",
+      "text": "Si tienes una vacante o un proyecto, escríbeme.",
+      "whatsapp": "WhatsApp",
+      "email": "Correo",
+      "cv": "Descargar CV",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "closed": "CASO CERRADO",
+      "closedSub": "Gracias por seguir el hilo",
+      "privateNote": "Los datos de contacto son solo para responder a tu mensaje.",
+      "privacy": "Política de privacidad",
+      "hiddenLabel": "Versión escritorio",
+      "hiddenCta": "Abrir el escritorio",
+      "hiddenNote": "hay algo más aquí",
+      "footer": "David Agudelo Valencia · Medellín, Colombia",
+      "waMessage": "Hola David, vi tu portafolio y quiero hablar contigo."
+    }
+  },
+  "summary": {
+    "back": "Volver al tablero",
+    "eyebrow": "Resumen en 30 segundos",
+    "title": "David Agudelo Valencia",
+    "role": "Desarrollador full stack con foco en backend · Medellín, Colombia",
+    "profileTitle": "Perfil",
+    "profile": "Resuelvo problemas antes que acumular funcionalidades: diseño APIs, modelo datos y escribo lógica de negocio mantenible con PHP y Laravel, Vue y React.",
+    "experienceTitle": "Experiencia",
+    "experienceCompany": "Movilbox S.A.S. · Medellín",
+    "experiencePeriod": "Mayo 2021 — Mayo 2026",
+    "experienceText": "5 años en plataformas corporativas de alto volumen. En dos semanas resolví y desplegué un promedio de 2,5 incidencias diarias a producción, todas validadas y certificadas antes de cada despliegue. Lideré la migración de módulos del monolito a servicios independientes y optimicé consultas SQL de alta concurrencia.",
+    "projectsTitle": "Proyectos",
+    "stackTitle": "Herramientas",
+    "stack": "PHP · Laravel · Eloquent · APIs REST · MySQL · PostgreSQL · SQLite · Vue · React · TypeScript · Tailwind CSS · PHPUnit · Pest · Git · Docker · Jira",
+    "educationTitle": "Formación",
+    "education": [
+      "Ingeniería de Software y Datos — IU Digital (inicia en 2027)",
+      "Tecnólogo ADSI — SENA, 2018–2020",
+      "Técnico en Desarrollo de Software — Politécnico Colombiano Jaime Isaza Cadavid"
+    ],
+    "contactTitle": "Contacto",
+    "whatsapp": "WhatsApp",
+    "email": "Correo",
+    "cv": "Descargar CV",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "privacy": "Política de privacidad"
   }
 }

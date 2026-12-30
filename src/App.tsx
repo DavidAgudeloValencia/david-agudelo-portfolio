@@ -1,10 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from "react"
-import { Header } from "@/components/Header"
-import { Hero } from "@/components/Hero"
-import { About } from "@/components/About"
-import { Projects } from "@/components/Projects"
-import { Contact } from "@/components/Contact"
-import { Footer } from "@/components/Footer"
+import { Board } from "@/components/board/Board"
+import { Summary } from "@/components/board/Summary"
 import { PrivacyPolicy } from "@/components/PrivacyPolicy"
 import { LoadingScreen } from "@/components/desktop/LoadingScreen"
 
@@ -14,7 +10,7 @@ const DesktopView = lazy(() =>
   })),
 )
 
-export type RouteType = "home" | "privacy" | "portfolio"
+export type RouteType = "home" | "privacy" | "portfolio" | "summary"
 
 export const getRoute = (path: string, hash: string): RouteType => {
   const normalized = path.toLowerCase().replace(/\/$/, "")
@@ -43,6 +39,15 @@ export const getRoute = (path: string, hash: string): RouteType => {
     normHash === "#desktop"
   ) {
     return "portfolio"
+  }
+
+  if (
+    normalized === "/resumen" ||
+    normalized === "/summary" ||
+    normHash === "#resumen" ||
+    normHash === "#summary"
+  ) {
+    return "summary"
   }
 
   return "home"
@@ -94,18 +99,11 @@ function App() {
     )
   }
 
-  return (
-    <div className="min-h-screen">
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Projects />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
-  )
+  if (route === "summary") {
+    return <Summary />
+  }
+
+  return <Board />
 }
 
 export default App

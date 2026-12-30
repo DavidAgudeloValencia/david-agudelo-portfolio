@@ -17,9 +17,9 @@ export const GALLERY: GalleryItem[] = [
     url: "https://davidagudelo.com",
   },
   {
-    image: "system-main-h4otpc.laravel.cloud.png",
-    label: "system-main-h4otpc.laravel.cloud",
-    url: "https://system-main-h4otpc.laravel.cloud/users",
+    image: "systemforms.online.png",
+    label: "SystemForms · systemforms.online",
+    url: "https://systemforms.online",
   },
   {
     image: "multi-tenancy-bot-github.png",

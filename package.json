@@ -11,13 +11,19 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "catbg": "node scripts/optimize-cat-bg.mjs"
+    "catbg": "node scripts/optimize-cat-bg.mjs",
+    "textures": "node scripts/generate-textures.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",
+    "@fontsource-variable/archivo": "^6.0.1",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/courier-prime": "^6.0.0",
+    "@gsap/react": "^2.1.2",
     "@tailwindcss/vite": "^4.3.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "gsap": "^3.15.1",
     "i18next": "^26.3.6",
     "lucide-react": "^1.31.0",
     "pdfkit": "^0.20.2",

@@ -1,65 +1,4 @@
 {
-  "header": {
-    "cta": "Interactive portfolio"
-  },
-  "nav": {
-    "label": "Sections",
-    "about": "About",
-    "projects": "Projects",
-    "contact": "Contact"
-  },
-  "hero": {
-    "label": "David Agudelo · Medellín, Colombia",
-    "title": "Full Stack",
-    "subtitle": "Developer",
-    "subtitleLabel": "I build web apps and APIs with PHP (Laravel) and JavaScript (React). 5+ years taking ideas from design to production.",
-    "ctaPrimary": "Interactive portfolio",
-    "ctaSecondary": "View projects",
-    "statsLabel": "At a glance",
-    "stats": [
-      { "value": "5+", "label": "Years full stack" },
-      { "value": "12", "label": "Public repos" },
-      { "value": "Laravel", "label": "React · SQL · TS" },
-      { "value": "Medellín", "label": "Colombia" }
-    ],
-    "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "REST APIs", "Vue", "Git"]
-  },
-  "about": {
-    "label": "About me",
-    "title": "David, full stack developer",
-    "caption": "Full Stack Developer · Laravel & React",
-    "p1": "5+ years as a full stack developer at Movilbox (PHP/Laravel, React, SQL, TypeScript), building web platforms and scalable systems. In two weeks I shipped an average of 2.5 incidents per day to production, all validated and certified before deploy, without falling behind on my sprint.",
-    "p2": "I focus on clean code, solid backend architecture and well-designed APIs. I learn fast and enjoy solving real problems with technology.",
-    "highlights": [
-      "5+ years as a full stack developer (PHP/Laravel, React, SQL, TypeScript)",
-      "Software and Data Engineering — IU Digital (in progress, start 2027)",
-      "ADSI technologist — SENA",
-      "12 public GitHub repositories with real work"
-    ],
-    "ctaLInkedIn": "View my LinkedIn"
-  },
-  "projects": {
-    "label": "Projects",
-    "title": "What I've built",
-    "subtitle": "A selection of personal, practice and commercial projects.",
-    "viewCode": "View code",
-    "visit": "View demo",
-    "viewProject": "View project"
-  },
-  "contact": {
-    "label": "Contact",
-    "title": "Let's talk",
-    "subtitle": "An opportunity, a collaboration, or just want to chat about tech? Reach out.",
-    "cta": "Message me on WhatsApp",
-    "linkedin": "LinkedIn",
-    "github": "GitHub",
-    "small": "David Agudelo · Medellín, Colombia · Full Stack Developer"
-  },
-  "footer": {
-    "rights": "© 2026 David Agudelo Valencia · Made with passion from Medellín",
-    "stack": "Laravel · React · TypeScript · SQL",
-    "privacy": "Privacy Policy"
-  },
   "privacy": {
     "title": "Privacy and Data Processing Policy",
     "subtitle": "Legal compliance for WhatsApp Business API and Personal Data Protection (Law 1581 of 2012 / Meta Platforms).",
@@ -234,7 +173,14 @@
     "taskbar": {
       "start": "Start",
       "shutdown": "Shut down",
-      "tech": ["Laravel", "React", "TypeScript", "SQL", "Tailwind", "Git"]
+      "tech": [
+        "Laravel",
+        "React",
+        "TypeScript",
+        "SQL",
+        "Tailwind",
+        "Git"
+      ]
     },
     "profile": {
       "title": "FULL-STACK DEVELOPER",
@@ -351,5 +297,329 @@
         }
       ]
     }
+  },
+  "case": {
+    "meta": {
+      "openFile": "File No. 001",
+      "simulation": "Simulation"
+    },
+    "nav": {
+      "label": "Case sections",
+      "profile": "Profile",
+      "experience": "Experience",
+      "evidence": "Evidence",
+      "contact": "Contact",
+      "skip": "Skip to content"
+    },
+    "hero": {
+      "eyebrow": "Investigation board · Medellín, Colombia",
+      "name": "David Agudelo",
+      "role": "Full stack developer with a backend focus. I build APIs and web applications with PHP and Laravel, and connect them with Vue and React.",
+      "ctaThread": "Follow the thread",
+      "ctaSummary": "Read the 30-second summary",
+      "annotation": "person of interest",
+      "chips": [
+        {
+          "value": "PHP · Laravel",
+          "label": "Backend and APIs"
+        },
+        {
+          "value": "5 years",
+          "label": "Continuous experience"
+        },
+        {
+          "value": "Medellín",
+          "label": "Colombia"
+        }
+      ],
+      "photoCaption": "David Agudelo Valencia",
+      "photoAlt": "Portrait of David Agudelo Valencia",
+      "threadAria": "Red thread connecting the evidence in this case"
+    },
+    "profile": {
+      "eyebrow": "Scene 01",
+      "title": "The profile",
+      "folder": "File 001 — Profile",
+      "reportLabel": "Investigator's report",
+      "report": "I care more about solving a problem correctly than simply shipping a feature. I design APIs, model data and build business logic thinking about whoever will maintain it next.",
+      "note": "backend first",
+      "note2": "code someone else can maintain",
+      "factsTitle": "File facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Medellín, Colombia"
+        },
+        {
+          "label": "Role",
+          "value": "Full stack developer · backend first"
+        },
+        {
+          "label": "Experience",
+          "value": "5 years · May 2021 — May 2026"
+        },
+        {
+          "label": "Education",
+          "value": "ADSI Technologist (SENA) · Software and Data Engineering (starts 2027)"
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "Scene 02",
+      "title": "The record",
+      "company": "Movilbox S.A.S.",
+      "location": "Medellín, Colombia",
+      "period": "May 2021 — May 2026",
+      "summary": "Five years as a full stack and backend developer on high-volume corporate platforms: PHP and Laravel, React, SQL and TypeScript.",
+      "rolesLabel": "Roles",
+      "roles": [
+        {
+          "role": "Full Stack Programmer",
+          "period": "May 2025 — May 2026",
+          "detail": "Led the migration of modules from the monolith to independent services and integrated AI tools and prompt engineering into the development workflow."
+        },
+        {
+          "role": "Backend Developer",
+          "period": "May 2022 — May 2025",
+          "detail": "Optimized complex SQL queries on high-concurrency databases and refactored critical modules using SOLID and design patterns."
+        },
+        {
+          "role": "Full Stack Developer",
+          "period": "May 2021 — May 2022",
+          "detail": "End-to-end development of corporate applications in agile Scrum teams, shipping high-impact features to production."
+        }
+      ],
+      "proofLabel": "Featured evidence",
+      "proof": "At a critical stage I resolved and shipped an average of 2.5 production incidents per day for two weeks, each validated and certified before deployment, without dropping my sprint work.",
+      "achievementsLabel": "Results",
+      "problem": "Problem",
+      "action": "What I did",
+      "result": "Result",
+      "achievements": [
+        {
+          "problem": "Modules tightly coupled inside a monolith.",
+          "action": "Led their migration to independent services.",
+          "result": "Better decoupling and system performance."
+        },
+        {
+          "problem": "Complex queries on high-concurrency databases.",
+          "action": "Optimized the SQL queries.",
+          "result": "Reduced server response times."
+        },
+        {
+          "problem": "Critical modules that were hard to maintain.",
+          "action": "Refactored them using SOLID and design patterns.",
+          "result": "More maintainable code."
+        }
+      ]
+    },
+    "evidence": {
+      "eyebrow": "Scene 03",
+      "title": "The evidence",
+      "intro": "Each case file answers what the problem was, what I built, which technical decision I made and where it can be verified.",
+      "openCase": "Open case file",
+      "code": "View code",
+      "visit": "Visit project",
+      "close": "Close",
+      "problem": "The problem",
+      "built": "What I built",
+      "decision": "Technical decision",
+      "stack": "Stack",
+      "evidence": "Evidence",
+      "stampOpen": "Open source",
+      "stampLive": "In production",
+      "openAria": "Open the case file for {{name}}",
+      "botDemo": {
+        "label": "File 01 · Multi-Tenancy Bot",
+        "title": "One deployment, several clients",
+        "caption": "A message comes in, passes signature verification and is routed to one of three agents, each with its own documents.",
+        "simulation": "Simulation: no data is sent.",
+        "message": "Hi, I'd like information about a plan.",
+        "steps": [
+          "Incoming WhatsApp message",
+          "HMAC signature verified",
+          "Routed by number to its agent"
+        ],
+        "agents": [
+          {
+            "name": "Agent A",
+            "doc": "Base A · PDF"
+          },
+          {
+            "name": "Agent B",
+            "doc": "Base B · PDF"
+          },
+          {
+            "name": "Agent C",
+            "doc": "Base C · PDF"
+          }
+        ],
+        "reply": "Answer with traceable sources",
+        "replay": "Send another message"
+      },
+      "antiBot": {
+        "title": "Try the anti-bot",
+        "caption": "A normal submission passes; an instant one is rejected. Local simulation, no server.",
+        "normal": "Send normal response",
+        "instant": "Send in 0.2 s",
+        "pass": "Accepted. It passed the signed minimum fill time, the honeypot is empty and the per-IP limit is within range.",
+        "fail": "Rejected. A 0.2 s submission does not meet the signed minimum time: it is a bot.",
+        "reset": "Try again"
+      }
+    },
+    "method": {
+      "eyebrow": "Scene 04",
+      "title": "The operating method",
+      "intro": "An incident moves through four states. That is how a number becomes a way of working.",
+      "steps": [
+        {
+          "title": "Reported",
+          "text": "The symptom arrives. First I understand the scope and context before touching code."
+        },
+        {
+          "title": "Validated",
+          "text": "I reproduce the case, isolate the cause and confirm the fix targets the right problem."
+        },
+        {
+          "title": "Certified",
+          "text": "I test the solution and its side effects; nothing ships without passing the tests."
+        },
+        {
+          "title": "In production",
+          "text": "It ships validated and certified, while the sprint keeps moving."
+        }
+      ],
+      "token": "Incident",
+      "replay": "Play again",
+      "note": "2.5 incidents a day · 2 weeks"
+    },
+    "tools": {
+      "eyebrow": "Scene 05",
+      "title": "The tools",
+      "groups": [
+        {
+          "label": "I build with",
+          "items": [
+            "PHP",
+            "Laravel",
+            "Eloquent",
+            "REST APIs",
+            "MySQL",
+            "SQLite",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "label": "I connect with",
+          "items": [
+            "Vue",
+            "React",
+            "TypeScript",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "label": "I verify with",
+          "items": [
+            "PHPUnit",
+            "Pest",
+            "Postman",
+            "Insomnia"
+          ]
+        },
+        {
+          "label": "I work with",
+          "items": [
+            "Git",
+            "Docker",
+            "Jira"
+          ]
+        },
+        {
+          "label": "I have also used",
+          "items": [
+            "Python",
+            "Node.js",
+            "Cloudflare",
+            "Supabase",
+            "Lumen"
+          ]
+        }
+      ]
+    },
+    "openLines": {
+      "eyebrow": "Scene 06",
+      "title": "Open lines of inquiry",
+      "notes": [
+        "Application architecture and design",
+        "Query optimization, testing and queues",
+        "Data science and machine learning"
+      ],
+      "trainingLabel": "In training",
+      "training": [
+        {
+          "title": "Information Systems Analysis and Development Technologist (ADSI)",
+          "school": "SENA",
+          "period": "2018 — 2020"
+        },
+        {
+          "title": "Software Development Technician",
+          "school": "Politécnico Colombiano Jaime Isaza Cadavid",
+          "period": ""
+        },
+        {
+          "title": "Software and Data Engineering",
+          "school": "IU Digital",
+          "period": "starts 2027"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Scene 07",
+      "title": "Shall we close the case?",
+      "text": "If you have a role or a project in mind, write to me.",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "cv": "Download CV",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "closed": "CASE CLOSED",
+      "closedSub": "Thanks for following the thread",
+      "privateNote": "Your contact details are only used to reply to your message.",
+      "privacy": "Privacy policy",
+      "hiddenLabel": "Desktop version",
+      "hiddenCta": "Open the desktop",
+      "hiddenNote": "there is something else here",
+      "footer": "David Agudelo Valencia · Medellín, Colombia",
+      "waMessage": "Hi David, I saw your portfolio and I'd like to talk."
+    }
+  },
+  "summary": {
+    "back": "Back to the board",
+    "eyebrow": "30-second summary",
+    "title": "David Agudelo Valencia",
+    "role": "Full stack developer with a backend focus · Medellín, Colombia",
+    "profileTitle": "Profile",
+    "profile": "I solve problems before accumulating features: I design APIs, model data and write maintainable business logic with PHP and Laravel, Vue and React.",
+    "experienceTitle": "Experience",
+    "experienceCompany": "Movilbox S.A.S. · Medellín",
+    "experiencePeriod": "May 2021 — May 2026",
+    "experienceText": "5 years on high-volume corporate platforms. In two weeks I resolved and shipped an average of 2.5 production incidents per day, each validated and certified before deployment. I led the migration of modules from the monolith to independent services and optimized high-concurrency SQL queries.",
+    "projectsTitle": "Projects",
+    "stackTitle": "Tools",
+    "stack": "PHP · Laravel · Eloquent · REST APIs · MySQL · PostgreSQL · SQLite · Vue · React · TypeScript · Tailwind CSS · PHPUnit · Pest · Git · Docker · Jira",
+    "educationTitle": "Education",
+    "education": [
+      "Software and Data Engineering — IU Digital (starts 2027)",
+      "ADSI Technologist — SENA, 2018–2020",
+      "Software Development Technician — Politécnico Colombiano Jaime Isaza Cadavid"
+    ],
+    "contactTitle": "Contact",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "cv": "Download CV",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "privacy": "Privacy policy"
   }
 }

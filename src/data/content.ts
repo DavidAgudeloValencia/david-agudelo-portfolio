@@ -62,15 +62,15 @@ export const PROJECTS: Project[] = [
     private: true,
   },
   {
-    name: "System",
+    name: "SystemForms",
     description:
-      "Panel de administración de propietarios y encuestas: registro de usuarios, apartamentos y accesos, con vistas en Vue y backend desplegado en Laravel Cloud.",
+      "Plataforma de encuestas anónimas tipo Google Forms: 7 tipos de pregunta, anti-bot sin terceros, aislamiento por usuario, exportación CSV segura y borrado automático tras 7 días de gracia. Laravel 11, Inertia, Vue 3 y PostgreSQL serverless en Laravel Cloud.",
     descriptionEn:
-      "Owners and surveys admin panel: user, apartment and access registry, Vue views and a backend deployed on Laravel Cloud.",
-    tech: ["Vue", "Laravel Cloud", "PHP"],
+      "Anonymous Google Forms-style survey platform: 7 question types, in-house anti-bot, per-user isolation, safe CSV export and automatic deletion after a 7-day grace period. Laravel 11, Inertia, Vue 3 and serverless PostgreSQL on Laravel Cloud.",
+    tech: ["Laravel 11", "Vue 3", "PostgreSQL"],
     url: "https://github.com/DavidAgudeloValencia/system",
-    homepage: "https://system-main-h4otpc.laravel.cloud/users",
-    image: "system-main-h4otpc.laravel.cloud.png",
+    homepage: "https://systemforms.online",
+    image: "systemforms.online.png",
   },
 ]
 
