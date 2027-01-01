@@ -266,7 +266,7 @@ export function DesktopView({ onClose }: { onClose: () => void }) {
         type="button"
         aria-label={t("desktop.wallpapers.title")}
         onClick={(e) => setWpMenu({ x: e.clientX, y: e.clientY + 36 })}
-        className="absolute left-3 top-3 z-30 flex size-9 items-center justify-center rounded-xl border border-white/50 bg-white/60 text-[16px] shadow-[0_6px_16px_rgba(0,0,0,0.25)] backdrop-blur-xl transition-transform duration-150 hover:scale-105"
+        className="absolute left-3 top-3 z-30 hidden size-9 items-center justify-center rounded-xl border border-white/50 bg-white/60 text-[16px] shadow-[0_6px_16px_rgba(0,0,0,0.25)] backdrop-blur-xl transition-transform duration-150 hover:scale-105 md:flex"
       >
         🎨
       </button>
